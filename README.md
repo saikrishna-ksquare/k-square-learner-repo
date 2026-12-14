@@ -1,15 +1,41 @@
-# FDE Level-Up Program (Ksquare): code
+# FDE Level-Up Program (Ksquare): Code
 
-**New here? Start with [SETUP.md](SETUP.md)** to set up your Google Cloud workspace (your VM, your cluster and your image registry).
+## About Me
 
-| Folder | What it is |
+- **Name:** Sai Krishna Pedada
+- **Role:** FDE Engineer (Graduate Engineer Trainee)
+- **Organization:** The Ksquare Group
+- **Program:** Scaler FDE Programming
+
+## Getting Started
+
+**New here? Start with [SETUP.md](SETUP.md)** to configure your Google Cloud workspace, including your VM, Kubernetes cluster, and image registry.
+
+## Repository Structure
+
+| Folder | Description |
 |---|---|
-| `claims-app/` | ClaimDesk, the claims app for Meridian Mutual (Project 1, Days 1 to 22) |
-| `days/` | The task for each day (what to build and how it is checked) |
+| `claims-app/` | ClaimDesk, the claims application for Meridian Mutual (Project 1, Days 1–22). |
+| `days/` | Daily learning tasks, implementation requirements, and validation instructions. |
+| `scripts/` | Supporting scripts and utilities. |
 
-Every day has two Git tags: `day-NN-start` (where the day begins) and `day-NN-solution` (a working answer). The next day always starts from the previous day's solution, so nobody carries yesterday's gaps forward.
+## Learning Workflow
+
+Each day has two Git tags:
+
+- `day-NN-start` — Starting point for the day's task.
+- `day-NN-solution` — Working reference solution.
+
+Each new day starts from the previous day's solution, ensuring a consistent learning progression without carrying forward unresolved gaps.
+
+## Start Learning
 
 ```bash
+# Fetch all Git tags
 git fetch --tags
+
+# Start Day 1
 git checkout day-01-start
 ```
+
+**Learning approach:** Understand the task, implement it independently, validate your work, and refer to the solution when needed.
