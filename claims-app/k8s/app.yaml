@@ -7,7 +7,7 @@ kind: Deployment
 metadata:
   name: claimdesk
 spec:
-  replicas: 1                # TODO (2 of 3): we want 2 copies, so one can fail while the other serves
+  replicas: 2
   selector:
     matchLabels:
       app: claimdesk         # manage the pods that carry this label
@@ -18,9 +18,7 @@ spec:
     spec:
       containers:
         - name: claimdesk
-          # TODO (3 of 3): put your Project ID in place of YOUR_PROJECT_ID.
-          # The task gives a one-line command that does it for you.
-          image: asia-south1-docker.pkg.dev/YOUR_PROJECT_ID/claimdesk/claimdesk:day1
+          image: docker.io/saikrishna120705/claimdesk:day1
           ports:
             - containerPort: 8000      # the app listens on port 8000
           env:
