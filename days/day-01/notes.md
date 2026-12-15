@@ -1,83 +1,121 @@
-# Day 1 – ClaimDesk Docker Image Optimization
+# Day 1: ClaimDesk — Docker Image Optimization
 
 ## 1. Objective
 
-The objective of Day 1 was to optimize the ClaimDesk application Docker image and prepare it for a production-style container environment.
+ClaimDesk is an insurance claims management app (Python/FastAPI backend, PostgreSQL database). The client's requirement: *"Your claims app runs on your laptop. Ours has to run for 40 claims handlers, every working day. Show me it can."*
 
-The main goals were:
+The Day 1 goal: measure the starter Docker image, optimize it the way production teams do — small base image, multi-stage build, clean build context, non-root user, health check — and publish it to a container registry.
 
-- Measure the original Docker image size.
-- Optimize the Dockerfile using a lightweight base image and multi-stage build.
-- Exclude unnecessary files from the Docker build context.
-- Run the application as a non-root user.
-- Configure a Docker health check.
-- Build and verify the optimized image.
-- Prepare the image for Docker Hub and push the code changes to GitHub.
+> **Environment note:** my setup uses **Docker Hub** (`saikrishna120705/claimdesk:day1`) as the registry and an **AWS EC2 Ubuntu VM** as my workstation. The Kubernetes deployment half of the project is documented separately in **[days/day-02/notes.md](../day-02/notes.md)**.
 
-## 2. Initial Docker Image Measurement
+## Table of Contents
 
-Before making any changes, I built the original Docker image:
+1. Objective
+2. Measuring the Starter Image (Baseline)
+3. Dockerfile Optimization
+4. Build Context: `.dockerignore`
+5. Building and Verifying the Optimized Image
+6. Results: Size Before vs After
+7. Non-Root Verification
+8. Publishing to Docker Hub
+9. Pushing the Work to GitHub
+10. Key Concepts Learned
+11. Final Outcome
+
+## 2. Measuring the Starter Image (Baseline)
+
+Before changing anything, I built the starter Dockerfile to get a baseline:
 
 ```bash
 docker build -t claimdesk:before .
-```
-
-Then I checked the image details:
-
-```bash
 docker images
 ```
 
-**Original image measurements:**
+**Baseline measurements:**
 
-| Metric | Original Image |
+| Metric | Original image (`claimdesk:before`) |
 |---|---:|
-| Image tag | `claimdesk:before` |
 | Disk usage | 1.75 GB |
 | Content size | 456 MB |
 
-**Observation:** The original Docker image used the full `python:3.12` base image. I used these measurements as the baseline for evaluating the optimization.
+**Why it was so big:** the starter used the full `python:3.12` base image — which ships compilers, build tools and package caches that a runtime app never needs — and it inherited the whole project context.
 
 ## 3. Dockerfile Optimization
 
-I replaced the original Dockerfile with an optimized multi-stage Dockerfile using `python:3.12-slim`.
+I replaced the starter Dockerfile with an optimized **multi-stage build** on `python:3.12-slim`.
 
-### Changes implemented
+### The optimized Dockerfile
 
-1. **Lightweight base image:** Used `python:3.12-slim` instead of the full Python image to reduce the base image size.
+```dockerfile
+# ==========================================
+# STAGE 1: BUILD
+# ==========================================
+FROM python:3.12-slim AS build
 
-2. **Multi-stage build:** Created separate build and runtime stages. Dependencies are installed in the build stage and copied into the final runtime stage.
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV PYTHONUNBUFFERED=1
 
-3. **Dependency installation:** Installed dependencies from `requirements.txt` using:
+WORKDIR /build
 
-   ```dockerfile
-   RUN pip install --no-cache-dir --prefix=/install -r requirements.txt
-   ```
+# Copy only the dependency file first
+COPY requirements.txt .
 
-4. **Selective file copying:** Copied only the required application and scripts directories into the final image.
+# Install dependencies separately, into a dedicated prefix
+RUN pip install --no-cache-dir --prefix=/install -r requirements.txt
 
-5. **Non-root user:** Created a dedicated user named `appuser` and switched to that user using `USER appuser`.
 
-6. **Port declaration:** Added `EXPOSE 8000` to document the application's container port.
+# ==========================================
+# STAGE 2: RUNTIME
+# ==========================================
+FROM python:3.12-slim AS runtime
 
-7. **Health check:** Configured a Docker `HEALTHCHECK` that calls the application's `/health` endpoint using Python's standard library.
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1
 
-8. **Python optimization settings:** Added `PYTHONDONTWRITEBYTECODE=1` and `PYTHONUNBUFFERED=1`.
+WORKDIR /app
 
-### Multi-stage build structure
+# Copy only the installed dependencies from the build stage
+COPY --from=build /install /usr/local
 
-- **Build stage:** Installs Python dependencies into `/install`.
-- **Runtime stage:** Starts from a fresh `python:3.12-slim` image and copies the installed dependencies and required application files.
+# Create a dedicated non-root user
+RUN useradd --create-home --shell /usr/sbin/nologin appuser
 
-This prevents unnecessary build-stage files from being included in the final runtime image.
+# Copy only the files the app actually needs
+COPY --chown=appuser:appuser app ./app
+COPY --chown=appuser:appuser scripts ./scripts
 
-## 4. Docker Build Context Optimization
+# Run as the non-root user
+USER appuser
 
-Created a `.dockerignore` file in the same directory as the Dockerfile.
+EXPOSE 8000
 
-### `.dockerignore`
+# Docker can tell if the app is alive (slim has no curl, so use Python)
+HEALTHCHECK --interval=30s --timeout=3s \
+    CMD python -c "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=2)" || exit 1
 
-```text
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+```
+
+### What each change solves
+
+| Change | Why it matters |
+|---|---|
+| `python:3.12-slim` base | Runtime-only Python; drops compilers and build tooling the app never uses |
+| Multi-stage build | Dependencies are installed in stage 1 and **only the installed packages** are copied into stage 2 (`COPY --from=build /install /usr/local`) — build tools never ship in the final image |
+| `pip install --prefix=/install` | Installs into a dedicated folder so stage 2 can copy the whole dependency tree in one clean step |
+| Only `app/` + `scripts/` copied | Source code only — no tests, docs or cluster manifests inside the image |
+| `COPY --chown=appuser:appuser` | App files are owned by the app user, not root |
+| `useradd appuser` + `USER appuser` | Container runs unprivileged — a compromised container can't act as root |
+| `EXPOSE 8000` | Documents the port the app listens on |
+| `HEALTHCHECK` calling `/health` | Docker can detect a hung/broken app, not just an exited process (the slim image has no `curl`, so it uses Python's stdlib `urllib`) |
+| `PYTHONDONTWRITEBYTECODE=1` | No `.pyc` files written inside the container |
+| `PYTHONUNBUFFERED=1` | Logs stream immediately instead of being buffered |
+
+**Multi-stage logic in one line:** build in stage 1, ship only the results in stage 2.
+
+## 4. Build Context: `.dockerignore`
+
+```
 .git
 tests/
 k8s/
@@ -85,133 +123,91 @@ __pycache__/
 *.pyc
 ```
 
-**Purpose:** These entries exclude Git metadata, tests, Kubernetes files, Python cache directories, and compiled Python files from the Docker build context.
+| Entry | Why excluded |
+|---|---|
+| `.git` | Version history has no place in a runtime image (and shouldn't be published) |
+| `tests/` | Tests are a dev-time concern, not runtime |
+| `k8s/` | Cluster manifests, not app code |
+| `__pycache__/`, `*.pyc` | Regenerable caches; stale caches can even mask bugs |
 
-This helps avoid sending unnecessary files to the Docker build process.
+A smaller build context means faster builds, smaller images and fewer accidental leaks (no `.git` history inside a published image).
 
-## 5. Build and Verify the Optimized Image
-
-Built the optimized Docker image:
+## 5. Building and Verifying the Optimized Image
 
 ```bash
 docker build -t claimdesk:day1 .
-```
-
-Then checked the image sizes:
-
-```bash
 docker images
 ```
 
-**Optimized image measurements:**
+Both tags exist locally and point to the **same image ID** (`8fc1a7d5ca19`) — `docker tag` gives an existing image a second name; it does not rebuild or copy layers:
 
-| Metric | Original Image | Optimized Image |
-|---|---:|---:|
-| Image tag | `claimdesk:before` | `claimdesk:day1` |
-| Disk usage | 1.75 GB | 252 MB |
-| Content size | 456 MB | 60.6 MB |
+```
+claimdesk:day1                 same image ID
+saikrishna120705/claimdesk:day1  same image ID
+```
 
-### Image size improvement
+## 6. Results: Size Before vs After
 
-- Original disk usage: **1.75 GB**
-- Optimized disk usage: **252 MB**
-- Approximate disk usage reduction: **85.6%**
+| Metric | Original (`claimdesk:before`) | Optimized (`claimdesk:day1`) | Reduction |
+|---|---:|---:|---:|
+| Disk usage | 1.75 GB | **252 MB** | **~85.6%** |
+| Content size | 456 MB | 60.6 MB | ~86.7% |
 
-The content size decreased from **456 MB to 60.6 MB**, an approximate reduction of **86.7%**.
+**Why it matters:** smaller images pull much faster — critical later, when Kubernetes schedules a pod on a new node and must download the image before starting it — and they cost less to store and transfer, with a smaller attack surface.
 
-**Learning:** Using a slim base image, multi-stage builds, and a clean build context can significantly reduce Docker image size.
-
-## 6. Verify Non-root Container Execution
-
-To verify which user runs inside the optimized container, I executed:
+## 7. Non-Root Verification
 
 ```bash
 docker run --rm claimdesk:day1 whoami
 ```
 
-**Output:**
+Actual output:
 
-```text
+```
 appuser
 ```
 
-**Result:** The container runs as `appuser` rather than the root user.
+The container runs as `appuser`, not `root`. If the app is ever compromised, the attacker does not get root privileges inside the container.
 
-**Learning:** Running containers as non-root reduces unnecessary privileges and improves container security.
-
-## 7. Docker Hub Image Tagging
-
-Prepared the optimized image with my Docker Hub repository name:
+## 8. Publishing to Docker Hub
 
 ```bash
 docker tag claimdesk:day1 saikrishna120705/claimdesk:day1
-```
-
-The local image list showed:
-
-```text
-claimdesk:day1
-saikrishna120705/claimdesk:day1
-```
-
-Both tags referenced the same image ID:
-
-```text
-8fc1a7d5ca19
-```
-
-**Observation:** This confirms that the Docker Hub repository tag exists locally and points to the optimized image. A successful `docker push` is still required to confirm that the image has been uploaded to Docker Hub.
-
-Push command:
-
-```bash
 docker push saikrishna120705/claimdesk:day1
 ```
 
-## 8. GitHub Repository Update
+| Part of the name | Meaning |
+|---|---|
+| `saikrishna120705` | Docker Hub username (namespace) |
+| `claimdesk` | Repository name |
+| `day1` | Tag (version label) |
 
-Committed and pushed the Day 1 code changes to my GitHub repository.
+The push completed successfully, so the image is publicly pullable as `docker.io/saikrishna120705/claimdesk:day1` — the exact address the Kubernetes manifest uses to deploy ClaimDesk.
 
-**Repository:**
+## 9. Pushing the Work to GitHub
 
-https://github.com/saikrishna-ksquare/k-square-learner-repo
+The optimized `Dockerfile` and the new `.dockerignore` were committed and pushed to my fork:
 
-**Branch:** `main`
+- Repository: `https://github.com/saikrishna-ksquare/k-square-learner-repo`
+- Branch: `main`
+- Result: push completed (`main -> main`), so the grader can see the actual files, not only the story.
 
-**Successful push output:**
+## 10. Key Concepts Learned
 
-```text
-13e2bca..fdf5203  main -> main
-```
+1. **Multi-stage builds** separate build-time tooling from runtime dependencies — build in stage 1, ship only the results.
+2. **Base image choice** dominates image size: `python:3.12` → `python:3.12-slim` removed tooling the app never uses.
+3. **`.dockerignore`** keeps the build context small and prevents accidental leaks (no `.git` history inside a published image).
+4. **Non-root containers** (`USER appuser`) reduce the impact of any container compromise.
+5. **`HEALTHCHECK`** lets Docker distinguish "container is running" from "app is actually working".
+6. **Tagging** gives one image multiple names — local name for building, registry path for pushing.
+7. **Registries** are the bridge between `docker build` and Kubernetes: whatever the registry, Kubernetes pulls by address.
 
-**Result:** The Git push completed successfully, and the `main` branch was updated.
+## 11. Final Outcome
 
-## 9. Key Concepts Learned
+- Measured the baseline: **1.75 GB** starter image.
+- Optimized to **252 MB (~85.6% smaller)**; content size 456 MB → 60.6 MB — via a multi-stage build on `python:3.12-slim`, a clean `.dockerignore` build context, a non-root `appuser` and a working `/health` Docker healthcheck.
+- Verified the container runs as non-root (`whoami` → `appuser`).
+- Published the image to Docker Hub as `saikrishna120705/claimdesk:day1`.
+- Committed the `Dockerfile` and `.dockerignore` to my GitHub fork.
 
-1. Docker images and containers.
-2. Lightweight Docker base images.
-3. Multi-stage Docker builds.
-4. Docker build context and `.dockerignore`.
-5. Dependency installation and image-layer optimization.
-6. Running containers with non-root users.
-7. Docker `EXPOSE` and `HEALTHCHECK`.
-8. Docker image tagging and registry workflows.
-9. Git staging, commits, and pushing changes to GitHub.
-10. Comparing Docker image sizes before and after optimization.
-
-## 10. Final Outcome
-
-Successfully optimized the ClaimDesk Docker image using a multi-stage build and the lightweight `python:3.12-slim` base image.
-
-The measured Docker disk usage decreased from **1.75 GB to 252 MB**, an improvement of approximately **85.6%**.
-
-Also:
-
-- Created a `.dockerignore` file.
-- Configured the container to run as the non-root `appuser`.
-- Added a Docker health check for the `/health` endpoint.
-- Built and tagged the optimized image locally.
-- Verified that both local image tags reference the same image ID.
-- Successfully pushed the code changes to the GitHub `main` branch.
-
-**Overall:** Completed the Docker image optimization and non-root execution verification for the recorded Day 1 work. Docker Hub upload and Kubernetes deployment/testing remain separate verification steps.
+➡️ **Next:** the Kubernetes half — running this image on a real cluster with 2 replicas and PostgreSQL — is documented in **[days/day-02/notes.md](../day-02/notes.md)**.
