@@ -1,0 +1,13 @@
+CLAIM DOCUMENTS: C-1206 (made-up data for training)
+
+--- Email from customer ---
+From: Rahul Verma
+Subject: Lost baggage claim MM-POL-40112
+
+Hi,
+My checked bag did not arrive on flight 6E-1041, Delhi to Singapore, on 3 November 2026. The airline found it after 4 days. I had to buy clothes and toiletries in Singapore. Total Rs 18,200 (receipts attached). Also attached: claim form, boarding pass and ticket, the airline's delayed baggage report (PIR no. SINAI12345).
+Rahul
+
+--- Attachment: Receipts (summary) ---
+Uniqlo Orchard: SGD 186 (Rs 11,700) | Watsons: SGD 42 (Rs 2,650) | Charles and Keith: SGD 61 (Rs 3,850)
+Total: Rs 18,200

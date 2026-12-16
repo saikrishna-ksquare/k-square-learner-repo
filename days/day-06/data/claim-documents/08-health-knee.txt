@@ -1,0 +1,17 @@
+CLAIM DOCUMENTS: C-1208 (made-up data for training)
+
+--- Email from customer ---
+From: Sneha Kulkarni
+Subject: Knee surgery claim, MM-POL-28807
+
+Dear team,
+I had knee replacement surgery at Jupiter Hospital, Baner, on 20 November 2026. Total bill Rs 3,40,000. All documents are attached: claim form, discharge summary, bill, prescription.
+Sneha Kulkarni
+
+--- Attachment: Policy schedule (extract) ---
+Policy MM-POL-28807, Health Secure Plus. Insured: Sneha Kulkarni.
+Policy start date: 1 October 2026. Sum insured: Rs 5,00,000.
+Waiting period: 2 years for joint replacement surgery, unless needed because of an accident.
+
+--- Attachment: Discharge summary (extract) ---
+Diagnosis: Osteoarthritis of both knees, worse over 5 years. Procedure: total knee replacement, right knee. Not related to injury.

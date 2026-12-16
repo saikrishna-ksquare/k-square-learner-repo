@@ -1,0 +1,8 @@
+# Terraform's working files, its notebook (state) and your own values: never in Git.
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+tfplan
+*.tfvars
+!terraform.tfvars.example

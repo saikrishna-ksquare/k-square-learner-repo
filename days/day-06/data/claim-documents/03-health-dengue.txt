@@ -1,0 +1,16 @@
+CLAIM DOCUMENTS: C-1203 (made-up data for training)
+
+--- Email from customer ---
+From: Kunal Joshi
+Subject: Dengue hospital bill claim - MM-POL-20981
+
+Hi team, mere father ko dengue hua tha, 3 din Ruby Hall Clinic mein admit the (14 Nov se 17 Nov 2026). Total bill Rs 61,240 aaya. Claim form, discharge summary, final bill aur doctor ka prescription attach kar diya hai. Please jaldi process kar dijiye, thank you.
+Kunal
+
+--- Attachment: Discharge summary (extract) ---
+Ruby Hall Clinic, Pune. Patient: Suresh Joshi, 64 M. Admitted 14/11/2026, discharged 17/11/2026.
+Diagnosis: Dengue fever with low platelets. Condition at discharge: stable.
+
+--- Attachment: Final bill (extract) ---
+Room charges 18,000 | Investigations 14,640 | Medicines 9,600 | Doctor fees 12,000 | Platelet transfusion 7,000
+GRAND TOTAL: Rs 61,240

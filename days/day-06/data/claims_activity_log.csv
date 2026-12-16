@@ -1,0 +1,1717 @@
+claim_id,claim_type,amount_inr,step,done_by,started_at,ended_at
+C-1001,motor,95000,Claim received,system,2026-11-02 10:27,2026-11-02 10:27
+C-1001,motor,95000,Data entry,handler,2026-11-02 10:56,2026-11-02 11:09
+C-1001,motor,95000,Policy check,handler,2026-11-02 11:11,2026-11-02 11:27
+C-1001,motor,95000,Document check,handler,2026-11-02 11:31,2026-11-02 11:36
+C-1001,motor,95000,Assessment,handler,2026-11-02 12:03,2026-11-02 12:16
+C-1001,motor,95000,Supervisor approval,supervisor,2026-11-02 13:07,2026-11-02 13:11
+C-1001,motor,95000,Payment instruction,handler,2026-11-02 13:19,2026-11-02 13:24
+C-1001,motor,95000,Customer letter,handler,2026-11-02 13:33,2026-11-02 13:41
+C-1002,motor,63000,Claim received,system,2026-11-03 11:01,2026-11-03 11:01
+C-1002,motor,63000,Data entry,handler,2026-11-03 11:32,2026-11-03 11:38
+C-1002,motor,63000,Policy check,handler,2026-11-03 11:41,2026-11-03 11:55
+C-1002,motor,63000,Document check,handler,2026-11-03 11:57,2026-11-03 12:07
+C-1002,motor,63000,Assessment,handler,2026-11-03 12:12,2026-11-03 12:33
+C-1002,motor,63000,Sent back by supervisor,supervisor,2026-11-03 13:12,2026-11-03 13:15
+C-1002,motor,63000,Assessment,handler,2026-11-03 13:33,2026-11-03 13:41
+C-1002,motor,63000,Supervisor approval,supervisor,2026-11-03 14:10,2026-11-03 14:14
+C-1002,motor,63000,Payment instruction,handler,2026-11-03 14:19,2026-11-03 14:23
+C-1002,motor,63000,Customer letter,handler,2026-11-03 14:32,2026-11-03 14:43
+C-1003,travel,53100,Claim received,system,2026-11-04 11:11,2026-11-04 11:11
+C-1003,travel,53100,Data entry,handler,2026-11-04 11:36,2026-11-04 11:50
+C-1003,travel,53100,Policy check,handler,2026-11-04 11:51,2026-11-04 12:08
+C-1003,travel,53100,Document check,handler,2026-11-04 12:10,2026-11-04 12:18
+C-1003,travel,53100,Request missing documents,handler,2026-11-04 12:20,2026-11-04 12:27
+C-1003,travel,53100,Document check,handler,2026-11-05 13:38,2026-11-05 13:43
+C-1003,travel,53100,Assessment,handler,2026-11-05 14:00,2026-11-05 14:11
+C-1003,travel,53100,Supervisor approval,supervisor,2026-11-05 14:48,2026-11-05 14:52
+C-1003,travel,53100,Payment instruction,handler,2026-11-05 15:01,2026-11-05 15:06
+C-1003,travel,53100,Customer letter,handler,2026-11-05 15:11,2026-11-05 15:17
+C-1004,travel,59300,Claim received,system,2026-11-05 11:49,2026-11-05 11:49
+C-1004,travel,59300,Data entry,handler,2026-11-05 12:09,2026-11-05 12:29
+C-1004,travel,59300,Policy check,handler,2026-11-05 12:36,2026-11-05 12:50
+C-1004,travel,59300,Document check,handler,2026-11-05 12:52,2026-11-05 12:58
+C-1004,travel,59300,Assessment,handler,2026-11-05 13:18,2026-11-05 13:38
+C-1004,travel,59300,Supervisor approval,supervisor,2026-11-05 14:24,2026-11-05 14:28
+C-1004,travel,59300,Payment instruction,handler,2026-11-05 14:42,2026-11-05 14:45
+C-1004,travel,59300,Customer letter,handler,2026-11-05 14:53,2026-11-05 14:58
+C-1005,health,60400,Claim received,system,2026-11-06 11:37,2026-11-06 11:37
+C-1005,health,60400,Data entry,handler,2026-11-06 12:01,2026-11-06 12:12
+C-1005,health,60400,Policy check,handler,2026-11-06 12:19,2026-11-06 12:30
+C-1005,health,60400,Document check,handler,2026-11-06 12:32,2026-11-06 12:44
+C-1005,health,60400,Request missing documents,handler,2026-11-06 12:45,2026-11-06 12:48
+C-1005,health,60400,Document check,handler,2026-11-09 10:48,2026-11-09 10:56
+C-1005,health,60400,Assessment,handler,2026-11-09 11:40,2026-11-09 11:56
+C-1005,health,60400,Supervisor approval,supervisor,2026-11-09 12:36,2026-11-09 12:40
+C-1005,health,60400,Payment instruction,handler,2026-11-09 12:47,2026-11-09 12:52
+C-1005,health,60400,Customer letter,handler,2026-11-09 12:58,2026-11-09 13:05
+C-1006,health,55000,Claim received,system,2026-11-09 09:51,2026-11-09 09:51
+C-1006,health,55000,Data entry,handler,2026-11-09 10:07,2026-11-09 10:21
+C-1006,health,55000,Policy check,handler,2026-11-09 10:25,2026-11-09 10:40
+C-1006,health,55000,Document check,handler,2026-11-09 10:42,2026-11-09 10:50
+C-1006,health,55000,Assessment,handler,2026-11-09 11:14,2026-11-09 11:32
+C-1006,health,55000,Supervisor approval,supervisor,2026-11-09 12:07,2026-11-09 12:10
+C-1006,health,55000,Payment instruction,handler,2026-11-09 12:21,2026-11-09 12:25
+C-1006,health,55000,Customer letter,handler,2026-11-09 12:34,2026-11-09 12:42
+C-1007,health,326500,Claim received,system,2026-11-10 11:39,2026-11-10 11:39
+C-1007,health,326500,Data entry,handler,2026-11-10 11:57,2026-11-10 12:17
+C-1007,health,326500,Policy check,handler,2026-11-10 12:22,2026-11-10 12:37
+C-1007,health,326500,Document check,handler,2026-11-10 12:40,2026-11-10 12:45
+C-1007,health,326500,Assessment,handler,2026-11-10 13:06,2026-11-10 13:26
+C-1007,health,326500,Supervisor approval,supervisor,2026-11-10 14:16,2026-11-10 14:19
+C-1007,health,326500,Payment instruction,handler,2026-11-10 14:26,2026-11-10 14:31
+C-1007,health,326500,Customer letter,handler,2026-11-10 14:39,2026-11-10 14:46
+C-1008,travel,6400,Claim received,system,2026-11-11 11:31,2026-11-11 11:31
+C-1008,travel,6400,Data entry,handler,2026-11-11 11:48,2026-11-11 12:07
+C-1008,travel,6400,Policy check,handler,2026-11-11 12:11,2026-11-11 12:26
+C-1008,travel,6400,Document check,handler,2026-11-11 12:30,2026-11-11 12:37
+C-1008,travel,6400,Assessment,handler,2026-11-11 13:09,2026-11-11 13:32
+C-1008,travel,6400,Supervisor approval,supervisor,2026-11-11 14:05,2026-11-11 14:09
+C-1008,travel,6400,Payment instruction,handler,2026-11-11 14:17,2026-11-11 14:22
+C-1008,travel,6400,Customer letter,handler,2026-11-11 14:26,2026-11-11 14:36
+C-1009,motor,121600,Claim received,system,2026-11-12 11:25,2026-11-12 11:25
+C-1009,motor,121600,Data entry,handler,2026-11-12 11:53,2026-11-12 12:05
+C-1009,motor,121600,Policy check,handler,2026-11-12 12:06,2026-11-12 12:20
+C-1009,motor,121600,Document check,handler,2026-11-12 12:24,2026-11-12 12:32
+C-1009,motor,121600,Assessment,handler,2026-11-12 13:13,2026-11-12 13:24
+C-1009,motor,121600,Supervisor approval,supervisor,2026-11-12 14:23,2026-11-12 14:28
+C-1009,motor,121600,Payment instruction,handler,2026-11-12 14:35,2026-11-12 14:41
+C-1009,motor,121600,Customer letter,handler,2026-11-12 14:49,2026-11-12 14:57
+C-1010,motor,65400,Claim received,system,2026-11-13 11:16,2026-11-13 11:16
+C-1010,motor,65400,Data entry,handler,2026-11-13 11:35,2026-11-13 11:53
+C-1010,motor,65400,Policy check,handler,2026-11-13 11:55,2026-11-13 12:09
+C-1010,motor,65400,Document check,handler,2026-11-13 12:11,2026-11-13 12:19
+C-1010,motor,65400,Assessment,handler,2026-11-13 12:50,2026-11-13 13:10
+C-1010,motor,65400,Supervisor approval,supervisor,2026-11-13 14:02,2026-11-13 14:06
+C-1010,motor,65400,Payment instruction,handler,2026-11-13 14:12,2026-11-13 14:18
+C-1010,motor,65400,Customer letter,handler,2026-11-13 14:27,2026-11-13 14:33
+C-1011,motor,62200,Claim received,system,2026-11-16 11:56,2026-11-16 11:56
+C-1011,motor,62200,Data entry,handler,2026-11-16 12:17,2026-11-16 12:30
+C-1011,motor,62200,Policy check,handler,2026-11-16 12:33,2026-11-16 12:45
+C-1011,motor,62200,Document check,handler,2026-11-16 12:48,2026-11-16 12:53
+C-1011,motor,62200,Assessment,handler,2026-11-16 13:04,2026-11-16 13:19
+C-1011,motor,62200,Supervisor approval,supervisor,2026-11-16 14:22,2026-11-16 14:27
+C-1011,motor,62200,Payment instruction,handler,2026-11-16 14:34,2026-11-16 14:39
+C-1011,motor,62200,Customer letter,handler,2026-11-16 14:48,2026-11-16 14:58
+C-1012,motor,34000,Claim received,system,2026-11-17 09:46,2026-11-17 09:46
+C-1012,motor,34000,Data entry,handler,2026-11-17 10:04,2026-11-17 10:23
+C-1012,motor,34000,Policy check,handler,2026-11-17 10:27,2026-11-17 10:42
+C-1012,motor,34000,Document check,handler,2026-11-17 10:43,2026-11-17 10:53
+C-1012,motor,34000,Assessment,handler,2026-11-17 11:16,2026-11-17 11:34
+C-1012,motor,34000,Supervisor approval,supervisor,2026-11-17 12:22,2026-11-17 12:26
+C-1012,motor,34000,Payment instruction,handler,2026-11-17 12:32,2026-11-17 12:36
+C-1012,motor,34000,Customer letter,handler,2026-11-17 12:45,2026-11-17 12:53
+C-1013,travel,33500,Claim received,system,2026-11-18 09:39,2026-11-18 09:39
+C-1013,travel,33500,Data entry,handler,2026-11-18 10:05,2026-11-18 10:19
+C-1013,travel,33500,Policy check,handler,2026-11-18 10:23,2026-11-18 10:40
+C-1013,travel,33500,Document check,handler,2026-11-18 10:45,2026-11-18 10:52
+C-1013,travel,33500,Assessment,handler,2026-11-18 11:27,2026-11-18 11:39
+C-1013,travel,33500,Supervisor approval,supervisor,2026-11-18 12:37,2026-11-18 12:41
+C-1013,travel,33500,Payment instruction,handler,2026-11-18 12:46,2026-11-18 12:52
+C-1013,travel,33500,Customer letter,handler,2026-11-18 12:57,2026-11-18 13:06
+C-1014,property,316000,Claim received,system,2026-11-19 10:01,2026-11-19 10:01
+C-1014,property,316000,Data entry,handler,2026-11-19 10:19,2026-11-19 10:39
+C-1014,property,316000,Policy check,handler,2026-11-19 10:43,2026-11-19 10:57
+C-1014,property,316000,Document check,handler,2026-11-19 11:01,2026-11-19 11:09
+C-1014,property,316000,Request missing documents,handler,2026-11-19 11:12,2026-11-19 11:18
+C-1014,property,316000,Document check,handler,2026-11-20 11:41,2026-11-20 11:48
+C-1014,property,316000,Assessment,handler,2026-11-20 12:04,2026-11-20 12:28
+C-1014,property,316000,Supervisor approval,supervisor,2026-11-20 13:11,2026-11-20 13:15
+C-1014,property,316000,Payment instruction,handler,2026-11-20 13:21,2026-11-20 13:27
+C-1014,property,316000,Customer letter,handler,2026-11-20 13:33,2026-11-20 13:44
+C-1015,motor,58100,Claim received,system,2026-11-20 11:48,2026-11-20 11:48
+C-1015,motor,58100,Data entry,handler,2026-11-20 12:05,2026-11-20 12:17
+C-1015,motor,58100,Policy check,handler,2026-11-20 12:21,2026-11-20 12:37
+C-1015,motor,58100,Document check,handler,2026-11-20 12:41,2026-11-20 12:49
+C-1015,motor,58100,Assessment,handler,2026-11-20 13:13,2026-11-20 13:35
+C-1015,motor,58100,Supervisor approval,supervisor,2026-11-20 14:39,2026-11-20 14:43
+C-1015,motor,58100,Payment instruction,handler,2026-11-20 14:47,2026-11-20 14:52
+C-1015,motor,58100,Customer letter,handler,2026-11-20 15:01,2026-11-20 15:09
+C-1016,motor,116700,Claim received,system,2026-11-23 09:44,2026-11-23 09:44
+C-1016,motor,116700,Data entry,handler,2026-11-23 10:03,2026-11-23 10:18
+C-1016,motor,116700,Policy check,handler,2026-11-23 10:24,2026-11-23 10:38
+C-1016,motor,116700,Document check,handler,2026-11-23 10:42,2026-11-23 10:49
+C-1016,motor,116700,Assessment,handler,2026-11-23 11:34,2026-11-23 11:47
+C-1016,motor,116700,Supervisor approval,supervisor,2026-11-23 11:59,2026-11-23 12:05
+C-1016,motor,116700,Payment instruction,handler,2026-11-23 12:14,2026-11-23 12:21
+C-1016,motor,116700,Customer letter,handler,2026-11-23 12:26,2026-11-23 12:36
+C-1017,health,164800,Claim received,system,2026-11-24 11:58,2026-11-24 11:58
+C-1017,health,164800,Data entry,handler,2026-11-24 12:16,2026-11-24 12:34
+C-1017,health,164800,Policy check,handler,2026-11-24 12:36,2026-11-24 12:52
+C-1017,health,164800,Document check,handler,2026-11-24 12:56,2026-11-24 13:04
+C-1017,health,164800,Assessment,handler,2026-11-24 13:19,2026-11-24 13:36
+C-1017,health,164800,Supervisor approval,supervisor,2026-11-24 14:30,2026-11-24 14:34
+C-1017,health,164800,Payment instruction,handler,2026-11-24 14:40,2026-11-24 14:45
+C-1017,health,164800,Customer letter,handler,2026-11-24 14:51,2026-11-24 14:59
+C-1018,motor,40800,Claim received,system,2026-11-25 09:41,2026-11-25 09:41
+C-1018,motor,40800,Data entry,handler,2026-11-25 10:09,2026-11-25 10:24
+C-1018,motor,40800,Policy check,handler,2026-11-25 10:30,2026-11-25 10:43
+C-1018,motor,40800,Document check,handler,2026-11-25 10:46,2026-11-25 10:53
+C-1018,motor,40800,Assessment,handler,2026-11-25 11:32,2026-11-25 11:54
+C-1018,motor,40800,Sent back by supervisor,supervisor,2026-11-25 12:33,2026-11-25 12:38
+C-1018,motor,40800,Assessment,handler,2026-11-25 12:46,2026-11-25 12:54
+C-1018,motor,40800,Supervisor approval,supervisor,2026-11-25 13:39,2026-11-25 13:44
+C-1018,motor,40800,Payment instruction,handler,2026-11-25 13:49,2026-11-25 13:54
+C-1018,motor,40800,Customer letter,handler,2026-11-25 14:02,2026-11-25 14:11
+C-1019,travel,43900,Claim received,system,2026-11-26 11:32,2026-11-26 11:32
+C-1019,travel,43900,Data entry,handler,2026-11-26 11:59,2026-11-26 12:14
+C-1019,travel,43900,Policy check,handler,2026-11-26 12:18,2026-11-26 12:27
+C-1019,travel,43900,Document check,handler,2026-11-26 12:31,2026-11-26 12:37
+C-1019,travel,43900,Assessment,handler,2026-11-26 13:11,2026-11-26 13:30
+C-1019,travel,43900,Supervisor approval,supervisor,2026-11-26 14:17,2026-11-26 14:21
+C-1019,travel,43900,Payment instruction,handler,2026-11-26 14:27,2026-11-26 14:31
+C-1019,travel,43900,Customer letter,handler,2026-11-26 14:38,2026-11-26 14:43
+C-1020,motor,55900,Claim received,system,2026-11-27 10:02,2026-11-27 10:02
+C-1020,motor,55900,Data entry,handler,2026-11-27 10:28,2026-11-27 10:46
+C-1020,motor,55900,Policy check,handler,2026-11-27 10:53,2026-11-27 11:11
+C-1020,motor,55900,Document check,handler,2026-11-27 11:15,2026-11-27 11:24
+C-1020,motor,55900,Assessment,handler,2026-11-27 11:57,2026-11-27 12:19
+C-1020,motor,55900,Supervisor approval,supervisor,2026-11-27 12:45,2026-11-27 12:49
+C-1020,motor,55900,Payment instruction,handler,2026-11-27 12:54,2026-11-27 13:00
+C-1020,motor,55900,Customer letter,handler,2026-11-27 13:08,2026-11-27 13:16
+C-1021,motor,35600,Claim received,system,2026-11-30 10:27,2026-11-30 10:27
+C-1021,motor,35600,Data entry,handler,2026-11-30 10:51,2026-11-30 11:11
+C-1021,motor,35600,Policy check,handler,2026-11-30 11:13,2026-11-30 11:26
+C-1021,motor,35600,Document check,handler,2026-11-30 11:30,2026-11-30 11:36
+C-1021,motor,35600,Assessment,handler,2026-11-30 11:58,2026-11-30 12:19
+C-1021,motor,35600,Supervisor approval,supervisor,2026-11-30 12:35,2026-11-30 12:39
+C-1021,motor,35600,Payment instruction,handler,2026-11-30 12:47,2026-11-30 12:51
+C-1021,motor,35600,Customer letter,handler,2026-11-30 12:59,2026-11-30 13:06
+C-1022,motor,25700,Claim received,system,2026-11-02 10:38,2026-11-02 10:38
+C-1022,motor,25700,Data entry,handler,2026-11-02 10:56,2026-11-02 11:14
+C-1022,motor,25700,Policy check,handler,2026-11-02 11:18,2026-11-02 11:38
+C-1022,motor,25700,Document check,handler,2026-11-02 11:41,2026-11-02 11:52
+C-1022,motor,25700,Assessment,handler,2026-11-02 12:14,2026-11-02 12:34
+C-1022,motor,25700,Supervisor approval,supervisor,2026-11-02 13:21,2026-11-02 13:24
+C-1022,motor,25700,Payment instruction,handler,2026-11-02 13:30,2026-11-02 13:34
+C-1022,motor,25700,Customer letter,handler,2026-11-02 13:37,2026-11-02 13:45
+C-1023,health,236400,Claim received,system,2026-11-03 11:49,2026-11-03 11:49
+C-1023,health,236400,Data entry,handler,2026-11-03 12:01,2026-11-03 12:17
+C-1023,health,236400,Policy check,handler,2026-11-03 12:21,2026-11-03 12:34
+C-1023,health,236400,Document check,handler,2026-11-03 12:37,2026-11-03 12:46
+C-1023,health,236400,Assessment,handler,2026-11-03 13:09,2026-11-03 13:24
+C-1023,health,236400,Supervisor approval,supervisor,2026-11-03 13:51,2026-11-03 13:54
+C-1023,health,236400,Payment instruction,handler,2026-11-03 14:04,2026-11-03 14:07
+C-1023,health,236400,Customer letter,handler,2026-11-03 14:13,2026-11-03 14:22
+C-1024,travel,9900,Claim received,system,2026-11-04 10:38,2026-11-04 10:38
+C-1024,travel,9900,Data entry,handler,2026-11-04 10:52,2026-11-04 11:14
+C-1024,travel,9900,Policy check,handler,2026-11-04 11:19,2026-11-04 11:30
+C-1024,travel,9900,Document check,handler,2026-11-04 11:32,2026-11-04 11:39
+C-1024,travel,9900,Assessment,handler,2026-11-04 12:11,2026-11-04 12:37
+C-1024,travel,9900,Supervisor approval,supervisor,2026-11-04 13:31,2026-11-04 13:35
+C-1024,travel,9900,Payment instruction,handler,2026-11-04 13:45,2026-11-04 13:50
+C-1024,travel,9900,Customer letter,handler,2026-11-04 13:54,2026-11-04 14:00
+C-1025,motor,62000,Claim received,system,2026-11-05 09:57,2026-11-05 09:57
+C-1025,motor,62000,Data entry,handler,2026-11-05 10:36,2026-11-05 10:54
+C-1025,motor,62000,Policy check,handler,2026-11-05 11:00,2026-11-05 11:15
+C-1025,motor,62000,Document check,handler,2026-11-05 11:17,2026-11-05 11:25
+C-1025,motor,62000,Assessment,handler,2026-11-05 11:35,2026-11-05 11:54
+C-1025,motor,62000,Supervisor approval,supervisor,2026-11-05 12:32,2026-11-05 12:37
+C-1025,motor,62000,Payment instruction,handler,2026-11-05 12:42,2026-11-05 12:47
+C-1025,motor,62000,Customer letter,handler,2026-11-05 12:53,2026-11-05 13:05
+C-1026,motor,78400,Claim received,system,2026-11-06 10:20,2026-11-06 10:20
+C-1026,motor,78400,Data entry,handler,2026-11-06 10:34,2026-11-06 10:54
+C-1026,motor,78400,Policy check,handler,2026-11-06 10:58,2026-11-06 11:09
+C-1026,motor,78400,Document check,handler,2026-11-06 11:10,2026-11-06 11:16
+C-1026,motor,78400,Assessment,handler,2026-11-06 11:39,2026-11-06 11:50
+C-1026,motor,78400,Supervisor approval,supervisor,2026-11-06 12:17,2026-11-06 12:21
+C-1026,motor,78400,Payment instruction,handler,2026-11-06 12:33,2026-11-06 12:38
+C-1026,motor,78400,Customer letter,handler,2026-11-06 12:49,2026-11-06 12:54
+C-1027,property,42500,Claim received,system,2026-11-09 11:53,2026-11-09 11:53
+C-1027,property,42500,Data entry,handler,2026-11-09 12:16,2026-11-09 12:30
+C-1027,property,42500,Policy check,handler,2026-11-09 12:34,2026-11-09 12:55
+C-1027,property,42500,Document check,handler,2026-11-09 12:59,2026-11-09 13:05
+C-1027,property,42500,Assessment,handler,2026-11-09 13:41,2026-11-09 14:03
+C-1027,property,42500,Supervisor approval,supervisor,2026-11-09 14:52,2026-11-09 14:57
+C-1027,property,42500,Payment instruction,handler,2026-11-09 15:01,2026-11-09 15:06
+C-1027,property,42500,Customer letter,handler,2026-11-09 15:07,2026-11-09 15:16
+C-1028,motor,72000,Claim received,system,2026-11-10 10:53,2026-11-10 10:53
+C-1028,motor,72000,Data entry,handler,2026-11-10 11:05,2026-11-10 11:25
+C-1028,motor,72000,Policy check,handler,2026-11-10 11:26,2026-11-10 11:39
+C-1028,motor,72000,Document check,handler,2026-11-10 11:43,2026-11-10 11:54
+C-1028,motor,72000,Assessment,handler,2026-11-10 12:22,2026-11-10 12:42
+C-1028,motor,72000,Supervisor approval,supervisor,2026-11-10 13:35,2026-11-10 13:37
+C-1028,motor,72000,Payment instruction,handler,2026-11-10 13:47,2026-11-10 13:50
+C-1028,motor,72000,Customer letter,handler,2026-11-10 13:56,2026-11-10 14:07
+C-1029,motor,25800,Claim received,system,2026-11-11 10:13,2026-11-11 10:13
+C-1029,motor,25800,Data entry,handler,2026-11-11 10:34,2026-11-11 10:51
+C-1029,motor,25800,Policy check,handler,2026-11-11 10:55,2026-11-11 11:11
+C-1029,motor,25800,Document check,handler,2026-11-11 11:13,2026-11-11 11:19
+C-1029,motor,25800,Assessment,handler,2026-11-11 11:51,2026-11-11 12:10
+C-1029,motor,25800,Supervisor approval,supervisor,2026-11-11 12:43,2026-11-11 12:48
+C-1029,motor,25800,Payment instruction,handler,2026-11-11 12:56,2026-11-11 13:00
+C-1029,motor,25800,Customer letter,handler,2026-11-11 13:04,2026-11-11 13:16
+C-1030,motor,24400,Claim received,system,2026-11-12 10:35,2026-11-12 10:35
+C-1030,motor,24400,Data entry,handler,2026-11-12 10:54,2026-11-12 11:11
+C-1030,motor,24400,Policy check,handler,2026-11-12 11:12,2026-11-12 11:26
+C-1030,motor,24400,Document check,handler,2026-11-12 11:30,2026-11-12 11:40
+C-1030,motor,24400,Request missing documents,handler,2026-11-12 11:42,2026-11-12 11:47
+C-1030,motor,24400,Document check,handler,2026-11-16 11:55,2026-11-16 12:02
+C-1030,motor,24400,Assessment,handler,2026-11-16 12:37,2026-11-16 12:55
+C-1030,motor,24400,Supervisor approval,supervisor,2026-11-16 13:14,2026-11-16 13:19
+C-1030,motor,24400,Payment instruction,handler,2026-11-16 13:31,2026-11-16 13:36
+C-1030,motor,24400,Customer letter,handler,2026-11-16 13:37,2026-11-16 13:48
+C-1031,property,43500,Claim received,system,2026-11-13 09:50,2026-11-13 09:50
+C-1031,property,43500,Data entry,handler,2026-11-13 10:03,2026-11-13 10:24
+C-1031,property,43500,Policy check,handler,2026-11-13 10:28,2026-11-13 10:41
+C-1031,property,43500,Document check,handler,2026-11-13 10:44,2026-11-13 10:54
+C-1031,property,43500,Assessment,handler,2026-11-13 11:29,2026-11-13 11:46
+C-1031,property,43500,Supervisor approval,supervisor,2026-11-13 12:23,2026-11-13 12:27
+C-1031,property,43500,Payment instruction,handler,2026-11-13 12:33,2026-11-13 12:37
+C-1031,property,43500,Customer letter,handler,2026-11-13 12:43,2026-11-13 12:50
+C-1032,health,303400,Claim received,system,2026-11-16 11:34,2026-11-16 11:34
+C-1032,health,303400,Data entry,handler,2026-11-16 11:58,2026-11-16 12:14
+C-1032,health,303400,Policy check,handler,2026-11-16 12:19,2026-11-16 12:35
+C-1032,health,303400,Document check,handler,2026-11-16 12:37,2026-11-16 12:47
+C-1032,health,303400,Assessment,handler,2026-11-16 13:27,2026-11-16 13:47
+C-1032,health,303400,Supervisor approval,supervisor,2026-11-16 14:09,2026-11-16 14:12
+C-1032,health,303400,Payment instruction,handler,2026-11-16 14:23,2026-11-16 14:29
+C-1032,health,303400,Customer letter,handler,2026-11-16 14:30,2026-11-16 14:38
+C-1033,health,26400,Claim received,system,2026-11-17 09:40,2026-11-17 09:40
+C-1033,health,26400,Data entry,handler,2026-11-17 10:16,2026-11-17 10:36
+C-1033,health,26400,Policy check,handler,2026-11-17 10:38,2026-11-17 10:51
+C-1033,health,26400,Document check,handler,2026-11-17 10:53,2026-11-17 10:59
+C-1033,health,26400,Assessment,handler,2026-11-17 11:22,2026-11-17 11:40
+C-1033,health,26400,Supervisor approval,supervisor,2026-11-17 12:31,2026-11-17 12:35
+C-1033,health,26400,Payment instruction,handler,2026-11-17 12:46,2026-11-17 12:52
+C-1033,health,26400,Customer letter,handler,2026-11-17 12:58,2026-11-17 13:12
+C-1034,travel,46400,Claim received,system,2026-11-18 11:43,2026-11-18 11:43
+C-1034,travel,46400,Data entry,handler,2026-11-18 12:18,2026-11-18 12:41
+C-1034,travel,46400,Policy check,handler,2026-11-18 12:48,2026-11-18 12:59
+C-1034,travel,46400,Document check,handler,2026-11-18 13:02,2026-11-18 13:12
+C-1034,travel,46400,Assessment,handler,2026-11-18 13:49,2026-11-18 14:02
+C-1034,travel,46400,Supervisor approval,supervisor,2026-11-18 14:32,2026-11-18 14:37
+C-1034,travel,46400,Payment instruction,handler,2026-11-18 14:42,2026-11-18 14:48
+C-1034,travel,46400,Customer letter,handler,2026-11-18 14:51,2026-11-18 14:59
+C-1035,travel,26500,Claim received,system,2026-11-19 11:07,2026-11-19 11:07
+C-1035,travel,26500,Data entry,handler,2026-11-19 11:26,2026-11-19 11:42
+C-1035,travel,26500,Policy check,handler,2026-11-19 11:48,2026-11-19 12:01
+C-1035,travel,26500,Document check,handler,2026-11-19 12:05,2026-11-19 12:13
+C-1035,travel,26500,Request missing documents,handler,2026-11-19 12:15,2026-11-19 12:23
+C-1035,travel,26500,Document check,handler,2026-11-22 12:36,2026-11-22 12:38
+C-1035,travel,26500,Assessment,handler,2026-11-22 12:55,2026-11-22 13:11
+C-1035,travel,26500,Supervisor approval,supervisor,2026-11-22 14:02,2026-11-22 14:06
+C-1035,travel,26500,Payment instruction,handler,2026-11-22 14:09,2026-11-22 14:13
+C-1035,travel,26500,Customer letter,handler,2026-11-22 14:16,2026-11-22 14:24
+C-1036,health,52900,Claim received,system,2026-11-20 11:12,2026-11-20 11:12
+C-1036,health,52900,Data entry,handler,2026-11-20 11:38,2026-11-20 11:54
+C-1036,health,52900,Policy check,handler,2026-11-20 12:01,2026-11-20 12:17
+C-1036,health,52900,Document check,handler,2026-11-20 12:20,2026-11-20 12:29
+C-1036,health,52900,Assessment,handler,2026-11-20 12:53,2026-11-20 13:23
+C-1036,health,52900,Supervisor approval,supervisor,2026-11-20 14:31,2026-11-20 14:35
+C-1036,health,52900,Payment instruction,handler,2026-11-20 14:43,2026-11-20 14:48
+C-1036,health,52900,Customer letter,handler,2026-11-20 14:50,2026-11-20 15:00
+C-1037,health,86400,Claim received,system,2026-11-23 11:41,2026-11-23 11:41
+C-1037,health,86400,Data entry,handler,2026-11-23 12:00,2026-11-23 12:15
+C-1037,health,86400,Policy check,handler,2026-11-23 12:23,2026-11-23 12:35
+C-1037,health,86400,Document check,handler,2026-11-23 12:39,2026-11-23 12:50
+C-1037,health,86400,Assessment,handler,2026-11-23 13:13,2026-11-23 13:34
+C-1037,health,86400,Supervisor approval,supervisor,2026-11-23 14:28,2026-11-23 14:32
+C-1037,health,86400,Payment instruction,handler,2026-11-23 14:38,2026-11-23 14:42
+C-1037,health,86400,Customer letter,handler,2026-11-23 14:48,2026-11-23 15:01
+C-1038,travel,29800,Claim received,system,2026-11-24 11:42,2026-11-24 11:42
+C-1038,travel,29800,Data entry,handler,2026-11-24 11:57,2026-11-24 12:12
+C-1038,travel,29800,Policy check,handler,2026-11-24 12:17,2026-11-24 12:28
+C-1038,travel,29800,Document check,handler,2026-11-24 12:31,2026-11-24 12:41
+C-1038,travel,29800,Request missing documents,handler,2026-11-24 12:44,2026-11-24 12:50
+C-1038,travel,29800,Document check,handler,2026-11-25 11:32,2026-11-25 11:39
+C-1038,travel,29800,Assessment,handler,2026-11-25 12:07,2026-11-25 12:28
+C-1038,travel,29800,Supervisor approval,supervisor,2026-11-25 13:21,2026-11-25 13:27
+C-1038,travel,29800,Payment instruction,handler,2026-11-25 13:39,2026-11-25 13:44
+C-1038,travel,29800,Customer letter,handler,2026-11-25 13:49,2026-11-25 13:58
+C-1039,motor,38800,Claim received,system,2026-11-25 11:42,2026-11-25 11:42
+C-1039,motor,38800,Data entry,handler,2026-11-25 12:05,2026-11-25 12:14
+C-1039,motor,38800,Policy check,handler,2026-11-25 12:15,2026-11-25 12:30
+C-1039,motor,38800,Document check,handler,2026-11-25 12:33,2026-11-25 12:39
+C-1039,motor,38800,Assessment,handler,2026-11-25 13:04,2026-11-25 13:22
+C-1039,motor,38800,Supervisor approval,supervisor,2026-11-25 13:39,2026-11-25 13:45
+C-1039,motor,38800,Payment instruction,handler,2026-11-25 13:50,2026-11-25 13:56
+C-1039,motor,38800,Customer letter,handler,2026-11-25 13:59,2026-11-25 14:08
+C-1040,travel,5200,Claim received,system,2026-11-26 10:34,2026-11-26 10:34
+C-1040,travel,5200,Data entry,handler,2026-11-26 10:55,2026-11-26 11:15
+C-1040,travel,5200,Policy check,handler,2026-11-26 11:19,2026-11-26 11:36
+C-1040,travel,5200,Document check,handler,2026-11-26 11:38,2026-11-26 11:43
+C-1040,travel,5200,Assessment,handler,2026-11-26 12:04,2026-11-26 12:28
+C-1040,travel,5200,Supervisor approval,supervisor,2026-11-26 13:27,2026-11-26 13:31
+C-1040,travel,5200,Payment instruction,handler,2026-11-26 13:38,2026-11-26 13:42
+C-1040,travel,5200,Customer letter,handler,2026-11-26 13:48,2026-11-26 13:59
+C-1041,motor,24500,Claim received,system,2026-11-27 10:02,2026-11-27 10:02
+C-1041,motor,24500,Data entry,handler,2026-11-27 10:32,2026-11-27 10:48
+C-1041,motor,24500,Policy check,handler,2026-11-27 10:55,2026-11-27 11:15
+C-1041,motor,24500,Document check,handler,2026-11-27 11:19,2026-11-27 11:27
+C-1041,motor,24500,Assessment,handler,2026-11-27 11:42,2026-11-27 12:05
+C-1041,motor,24500,Supervisor approval,supervisor,2026-11-27 12:43,2026-11-27 12:47
+C-1041,motor,24500,Payment instruction,handler,2026-11-27 12:53,2026-11-27 13:00
+C-1041,motor,24500,Customer letter,handler,2026-11-27 13:10,2026-11-27 13:15
+C-1042,health,296600,Claim received,system,2026-11-30 10:34,2026-11-30 10:34
+C-1042,health,296600,Data entry,handler,2026-11-30 10:43,2026-11-30 11:01
+C-1042,health,296600,Policy check,handler,2026-11-30 11:02,2026-11-30 11:17
+C-1042,health,296600,Document check,handler,2026-11-30 11:20,2026-11-30 11:27
+C-1042,health,296600,Assessment,handler,2026-11-30 12:00,2026-11-30 12:32
+C-1042,health,296600,Supervisor approval,supervisor,2026-11-30 13:06,2026-11-30 13:13
+C-1042,health,296600,Payment instruction,handler,2026-11-30 13:22,2026-11-30 13:29
+C-1042,health,296600,Customer letter,handler,2026-11-30 13:33,2026-11-30 13:45
+C-1043,motor,48100,Claim received,system,2026-11-02 11:50,2026-11-02 11:50
+C-1043,motor,48100,Data entry,handler,2026-11-02 12:07,2026-11-02 12:28
+C-1043,motor,48100,Policy check,handler,2026-11-02 12:35,2026-11-02 12:48
+C-1043,motor,48100,Document check,handler,2026-11-02 12:50,2026-11-02 13:02
+C-1043,motor,48100,Assessment,handler,2026-11-02 13:24,2026-11-02 13:42
+C-1043,motor,48100,Supervisor approval,supervisor,2026-11-02 14:20,2026-11-02 14:24
+C-1043,motor,48100,Payment instruction,handler,2026-11-02 14:28,2026-11-02 14:34
+C-1043,motor,48100,Customer letter,handler,2026-11-02 14:37,2026-11-02 14:47
+C-1044,health,214600,Claim received,system,2026-11-03 11:41,2026-11-03 11:41
+C-1044,health,214600,Data entry,handler,2026-11-03 11:57,2026-11-03 12:16
+C-1044,health,214600,Policy check,handler,2026-11-03 12:17,2026-11-03 12:35
+C-1044,health,214600,Document check,handler,2026-11-03 12:37,2026-11-03 12:43
+C-1044,health,214600,Assessment,handler,2026-11-03 13:16,2026-11-03 13:33
+C-1044,health,214600,Supervisor approval,supervisor,2026-11-03 13:59,2026-11-03 14:01
+C-1044,health,214600,Payment instruction,handler,2026-11-03 14:10,2026-11-03 14:14
+C-1044,health,214600,Customer letter,handler,2026-11-03 14:18,2026-11-03 14:28
+C-1045,health,142100,Claim received,system,2026-11-04 11:03,2026-11-04 11:03
+C-1045,health,142100,Data entry,handler,2026-11-04 11:32,2026-11-04 11:42
+C-1045,health,142100,Policy check,handler,2026-11-04 11:44,2026-11-04 11:57
+C-1045,health,142100,Document check,handler,2026-11-04 12:01,2026-11-04 12:06
+C-1045,health,142100,Request missing documents,handler,2026-11-04 12:08,2026-11-04 12:15
+C-1045,health,142100,Document check,handler,2026-11-08 10:27,2026-11-08 10:34
+C-1045,health,142100,Assessment,handler,2026-11-08 10:53,2026-11-08 11:12
+C-1045,health,142100,Supervisor approval,supervisor,2026-11-08 12:03,2026-11-08 12:07
+C-1045,health,142100,Payment instruction,handler,2026-11-08 12:15,2026-11-08 12:21
+C-1045,health,142100,Customer letter,handler,2026-11-08 12:24,2026-11-08 12:31
+C-1046,property,30200,Claim received,system,2026-11-05 09:46,2026-11-05 09:46
+C-1046,property,30200,Data entry,handler,2026-11-05 10:07,2026-11-05 10:17
+C-1046,property,30200,Policy check,handler,2026-11-05 10:19,2026-11-05 10:34
+C-1046,property,30200,Document check,handler,2026-11-05 10:36,2026-11-05 10:41
+C-1046,property,30200,Request missing documents,handler,2026-11-05 10:44,2026-11-05 10:46
+C-1046,property,30200,Document check,handler,2026-11-08 10:20,2026-11-08 10:25
+C-1046,property,30200,Assessment,handler,2026-11-08 10:47,2026-11-08 11:07
+C-1046,property,30200,Supervisor approval,supervisor,2026-11-08 11:23,2026-11-08 11:27
+C-1046,property,30200,Payment instruction,handler,2026-11-08 11:40,2026-11-08 11:45
+C-1046,property,30200,Customer letter,handler,2026-11-08 11:46,2026-11-08 11:57
+C-1047,motor,105400,Claim received,system,2026-11-06 09:46,2026-11-06 09:46
+C-1047,motor,105400,Data entry,handler,2026-11-06 10:03,2026-11-06 10:20
+C-1047,motor,105400,Policy check,handler,2026-11-06 10:21,2026-11-06 10:36
+C-1047,motor,105400,Document check,handler,2026-11-06 10:40,2026-11-06 10:48
+C-1047,motor,105400,Assessment,handler,2026-11-06 11:27,2026-11-06 11:48
+C-1047,motor,105400,Supervisor approval,supervisor,2026-11-06 12:17,2026-11-06 12:21
+C-1047,motor,105400,Payment instruction,handler,2026-11-06 12:32,2026-11-06 12:39
+C-1047,motor,105400,Customer letter,handler,2026-11-06 12:41,2026-11-06 12:48
+C-1048,motor,34000,Claim received,system,2026-11-09 09:49,2026-11-09 09:49
+C-1048,motor,34000,Data entry,handler,2026-11-09 09:59,2026-11-09 10:18
+C-1048,motor,34000,Policy check,handler,2026-11-09 10:20,2026-11-09 10:32
+C-1048,motor,34000,Document check,handler,2026-11-09 10:34,2026-11-09 10:46
+C-1048,motor,34000,Assessment,handler,2026-11-09 11:05,2026-11-09 11:31
+C-1048,motor,34000,Supervisor approval,supervisor,2026-11-09 12:08,2026-11-09 12:12
+C-1048,motor,34000,Payment instruction,handler,2026-11-09 12:24,2026-11-09 12:29
+C-1048,motor,34000,Customer letter,handler,2026-11-09 12:33,2026-11-09 12:42
+C-1049,travel,19300,Claim received,system,2026-11-10 11:23,2026-11-10 11:23
+C-1049,travel,19300,Data entry,handler,2026-11-10 11:51,2026-11-10 12:13
+C-1049,travel,19300,Policy check,handler,2026-11-10 12:16,2026-11-10 12:32
+C-1049,travel,19300,Document check,handler,2026-11-10 12:36,2026-11-10 12:46
+C-1049,travel,19300,Request missing documents,handler,2026-11-10 12:48,2026-11-10 12:57
+C-1049,travel,19300,Document check,handler,2026-11-13 12:36,2026-11-13 12:38
+C-1049,travel,19300,Assessment,handler,2026-11-13 13:09,2026-11-13 13:30
+C-1049,travel,19300,Supervisor approval,supervisor,2026-11-13 14:03,2026-11-13 14:06
+C-1049,travel,19300,Payment instruction,handler,2026-11-13 14:10,2026-11-13 14:13
+C-1049,travel,19300,Customer letter,handler,2026-11-13 14:25,2026-11-13 14:29
+C-1050,travel,31600,Claim received,system,2026-11-11 11:55,2026-11-11 11:55
+C-1050,travel,31600,Data entry,handler,2026-11-11 12:14,2026-11-11 12:30
+C-1050,travel,31600,Policy check,handler,2026-11-11 12:32,2026-11-11 12:50
+C-1050,travel,31600,Document check,handler,2026-11-11 12:53,2026-11-11 12:58
+C-1050,travel,31600,Request missing documents,handler,2026-11-11 13:00,2026-11-11 13:06
+C-1050,travel,31600,Document check,handler,2026-11-12 13:39,2026-11-12 13:44
+C-1050,travel,31600,Assessment,handler,2026-11-12 14:27,2026-11-12 14:44
+C-1050,travel,31600,Supervisor approval,supervisor,2026-11-12 15:39,2026-11-12 15:44
+C-1050,travel,31600,Payment instruction,handler,2026-11-12 15:50,2026-11-12 15:57
+C-1050,travel,31600,Customer letter,handler,2026-11-12 16:03,2026-11-12 16:12
+C-1051,motor,45800,Claim received,system,2026-11-12 11:48,2026-11-12 11:48
+C-1051,motor,45800,Data entry,handler,2026-11-12 11:56,2026-11-12 12:14
+C-1051,motor,45800,Policy check,handler,2026-11-12 12:15,2026-11-12 12:28
+C-1051,motor,45800,Document check,handler,2026-11-12 12:31,2026-11-12 12:39
+C-1051,motor,45800,Assessment,handler,2026-11-12 13:06,2026-11-12 13:32
+C-1051,motor,45800,Supervisor approval,supervisor,2026-11-12 14:23,2026-11-12 14:27
+C-1051,motor,45800,Payment instruction,handler,2026-11-12 14:41,2026-11-12 14:46
+C-1051,motor,45800,Customer letter,handler,2026-11-12 14:52,2026-11-12 15:00
+C-1052,health,80900,Claim received,system,2026-11-13 10:43,2026-11-13 10:43
+C-1052,health,80900,Data entry,handler,2026-11-13 10:57,2026-11-13 11:15
+C-1052,health,80900,Policy check,handler,2026-11-13 11:17,2026-11-13 11:26
+C-1052,health,80900,Document check,handler,2026-11-13 11:29,2026-11-13 11:38
+C-1052,health,80900,Assessment,handler,2026-11-13 12:00,2026-11-13 12:29
+C-1052,health,80900,Supervisor approval,supervisor,2026-11-13 12:54,2026-11-13 12:58
+C-1052,health,80900,Payment instruction,handler,2026-11-13 13:13,2026-11-13 13:19
+C-1052,health,80900,Customer letter,handler,2026-11-13 13:22,2026-11-13 13:32
+C-1053,property,83900,Claim received,system,2026-11-16 10:02,2026-11-16 10:02
+C-1053,property,83900,Data entry,handler,2026-11-16 10:16,2026-11-16 10:33
+C-1053,property,83900,Policy check,handler,2026-11-16 10:37,2026-11-16 10:47
+C-1053,property,83900,Document check,handler,2026-11-16 10:51,2026-11-16 11:00
+C-1053,property,83900,Assessment,handler,2026-11-16 11:24,2026-11-16 11:41
+C-1053,property,83900,Sent back by supervisor,supervisor,2026-11-16 12:39,2026-11-16 12:44
+C-1053,property,83900,Assessment,handler,2026-11-16 13:02,2026-11-16 13:15
+C-1053,property,83900,Supervisor approval,supervisor,2026-11-16 14:06,2026-11-16 14:10
+C-1053,property,83900,Payment instruction,handler,2026-11-16 14:17,2026-11-16 14:21
+C-1053,property,83900,Customer letter,handler,2026-11-16 14:28,2026-11-16 14:39
+C-1054,motor,125100,Claim received,system,2026-11-17 09:48,2026-11-17 09:48
+C-1054,motor,125100,Data entry,handler,2026-11-17 10:05,2026-11-17 10:17
+C-1054,motor,125100,Policy check,handler,2026-11-17 10:19,2026-11-17 10:37
+C-1054,motor,125100,Document check,handler,2026-11-17 10:40,2026-11-17 10:49
+C-1054,motor,125100,Assessment,handler,2026-11-17 11:10,2026-11-17 11:23
+C-1054,motor,125100,Supervisor approval,supervisor,2026-11-17 11:54,2026-11-17 11:57
+C-1054,motor,125100,Payment instruction,handler,2026-11-17 12:05,2026-11-17 12:08
+C-1054,motor,125100,Customer letter,handler,2026-11-17 12:09,2026-11-17 12:19
+C-1055,property,422100,Claim received,system,2026-11-18 11:46,2026-11-18 11:46
+C-1055,property,422100,Data entry,handler,2026-11-18 12:16,2026-11-18 12:34
+C-1055,property,422100,Policy check,handler,2026-11-18 12:39,2026-11-18 12:51
+C-1055,property,422100,Document check,handler,2026-11-18 12:54,2026-11-18 13:05
+C-1055,property,422100,Request missing documents,handler,2026-11-18 13:07,2026-11-18 13:14
+C-1055,property,422100,Document check,handler,2026-11-22 15:06,2026-11-22 15:09
+C-1055,property,422100,Assessment,handler,2026-11-22 15:32,2026-11-22 15:47
+C-1055,property,422100,Supervisor approval,supervisor,2026-11-22 17:00,2026-11-22 17:06
+C-1055,property,422100,Payment instruction,handler,2026-11-22 17:16,2026-11-22 17:21
+C-1055,property,422100,Customer letter,handler,2026-11-22 17:25,2026-11-22 17:39
+C-1056,property,52300,Claim received,system,2026-11-19 09:53,2026-11-19 09:53
+C-1056,property,52300,Data entry,handler,2026-11-19 10:21,2026-11-19 10:33
+C-1056,property,52300,Policy check,handler,2026-11-19 10:37,2026-11-19 10:51
+C-1056,property,52300,Document check,handler,2026-11-19 10:55,2026-11-19 11:03
+C-1056,property,52300,Assessment,handler,2026-11-19 11:25,2026-11-19 11:46
+C-1056,property,52300,Supervisor approval,supervisor,2026-11-19 12:59,2026-11-19 13:03
+C-1056,property,52300,Payment instruction,handler,2026-11-19 13:07,2026-11-19 13:12
+C-1056,property,52300,Customer letter,handler,2026-11-19 13:24,2026-11-19 13:34
+C-1057,health,53900,Claim received,system,2026-11-20 10:57,2026-11-20 10:57
+C-1057,health,53900,Data entry,handler,2026-11-20 11:21,2026-11-20 11:35
+C-1057,health,53900,Policy check,handler,2026-11-20 11:41,2026-11-20 11:54
+C-1057,health,53900,Document check,handler,2026-11-20 11:55,2026-11-20 12:02
+C-1057,health,53900,Assessment,handler,2026-11-20 12:28,2026-11-20 12:39
+C-1057,health,53900,Supervisor approval,supervisor,2026-11-20 13:44,2026-11-20 13:47
+C-1057,health,53900,Payment instruction,handler,2026-11-20 13:56,2026-11-20 14:01
+C-1057,health,53900,Customer letter,handler,2026-11-20 14:04,2026-11-20 14:12
+C-1058,property,73600,Claim received,system,2026-11-23 11:01,2026-11-23 11:01
+C-1058,property,73600,Data entry,handler,2026-11-23 11:27,2026-11-23 11:42
+C-1058,property,73600,Policy check,handler,2026-11-23 11:46,2026-11-23 12:02
+C-1058,property,73600,Document check,handler,2026-11-23 12:06,2026-11-23 12:20
+C-1058,property,73600,Assessment,handler,2026-11-23 12:43,2026-11-23 12:59
+C-1058,property,73600,Supervisor approval,supervisor,2026-11-23 13:43,2026-11-23 13:46
+C-1058,property,73600,Payment instruction,handler,2026-11-23 13:50,2026-11-23 13:56
+C-1058,property,73600,Customer letter,handler,2026-11-23 13:59,2026-11-23 14:05
+C-1059,property,97200,Claim received,system,2026-11-24 10:43,2026-11-24 10:43
+C-1059,property,97200,Data entry,handler,2026-11-24 10:55,2026-11-24 11:13
+C-1059,property,97200,Policy check,handler,2026-11-24 11:16,2026-11-24 11:31
+C-1059,property,97200,Document check,handler,2026-11-24 11:33,2026-11-24 11:42
+C-1059,property,97200,Assessment,handler,2026-11-24 11:54,2026-11-24 12:10
+C-1059,property,97200,Supervisor approval,supervisor,2026-11-24 12:59,2026-11-24 13:01
+C-1059,property,97200,Payment instruction,handler,2026-11-24 13:07,2026-11-24 13:13
+C-1059,property,97200,Customer letter,handler,2026-11-24 13:18,2026-11-24 13:23
+C-1060,motor,183700,Claim received,system,2026-11-25 10:17,2026-11-25 10:17
+C-1060,motor,183700,Data entry,handler,2026-11-25 10:41,2026-11-25 10:58
+C-1060,motor,183700,Policy check,handler,2026-11-25 11:02,2026-11-25 11:14
+C-1060,motor,183700,Document check,handler,2026-11-25 11:17,2026-11-25 11:27
+C-1060,motor,183700,Assessment,handler,2026-11-25 12:00,2026-11-25 12:19
+C-1060,motor,183700,Supervisor approval,supervisor,2026-11-25 13:34,2026-11-25 13:37
+C-1060,motor,183700,Payment instruction,handler,2026-11-25 13:46,2026-11-25 13:51
+C-1060,motor,183700,Customer letter,handler,2026-11-25 14:00,2026-11-25 14:06
+C-1061,motor,26200,Claim received,system,2026-11-26 11:20,2026-11-26 11:20
+C-1061,motor,26200,Data entry,handler,2026-11-26 11:40,2026-11-26 11:52
+C-1061,motor,26200,Policy check,handler,2026-11-26 11:58,2026-11-26 12:15
+C-1061,motor,26200,Document check,handler,2026-11-26 12:18,2026-11-26 12:26
+C-1061,motor,26200,Assessment,handler,2026-11-26 12:51,2026-11-26 13:13
+C-1061,motor,26200,Supervisor approval,supervisor,2026-11-26 13:46,2026-11-26 13:50
+C-1061,motor,26200,Payment instruction,handler,2026-11-26 13:56,2026-11-26 14:00
+C-1061,motor,26200,Customer letter,handler,2026-11-26 14:03,2026-11-26 14:08
+C-1062,health,97700,Claim received,system,2026-11-27 09:49,2026-11-27 09:49
+C-1062,health,97700,Data entry,handler,2026-11-27 10:09,2026-11-27 10:23
+C-1062,health,97700,Policy check,handler,2026-11-27 10:28,2026-11-27 10:39
+C-1062,health,97700,Document check,handler,2026-11-27 10:43,2026-11-27 10:56
+C-1062,health,97700,Assessment,handler,2026-11-27 11:10,2026-11-27 11:32
+C-1062,health,97700,Sent back by supervisor,supervisor,2026-11-27 12:36,2026-11-27 12:40
+C-1062,health,97700,Assessment,handler,2026-11-27 13:17,2026-11-27 13:22
+C-1062,health,97700,Supervisor approval,supervisor,2026-11-27 14:12,2026-11-27 14:16
+C-1062,health,97700,Payment instruction,handler,2026-11-27 14:24,2026-11-27 14:29
+C-1062,health,97700,Customer letter,handler,2026-11-27 14:36,2026-11-27 14:45
+C-1063,motor,22900,Claim received,system,2026-11-30 10:09,2026-11-30 10:09
+C-1063,motor,22900,Data entry,handler,2026-11-30 10:10,2026-11-30 10:26
+C-1063,motor,22900,Policy check,handler,2026-11-30 10:32,2026-11-30 10:47
+C-1063,motor,22900,Document check,handler,2026-11-30 10:50,2026-11-30 11:00
+C-1063,motor,22900,Assessment,handler,2026-11-30 11:10,2026-11-30 11:29
+C-1063,motor,22900,Supervisor approval,supervisor,2026-11-30 12:12,2026-11-30 12:16
+C-1063,motor,22900,Payment instruction,handler,2026-11-30 12:23,2026-11-30 12:26
+C-1063,motor,22900,Customer letter,handler,2026-11-30 12:34,2026-11-30 12:42
+C-1064,motor,28800,Claim received,system,2026-11-02 10:31,2026-11-02 10:31
+C-1064,motor,28800,Data entry,handler,2026-11-02 10:53,2026-11-02 11:09
+C-1064,motor,28800,Policy check,handler,2026-11-02 11:12,2026-11-02 11:30
+C-1064,motor,28800,Document check,handler,2026-11-02 11:33,2026-11-02 11:41
+C-1064,motor,28800,Request missing documents,handler,2026-11-02 11:43,2026-11-02 11:51
+C-1064,motor,28800,Document check,handler,2026-11-03 12:41,2026-11-03 12:45
+C-1064,motor,28800,Assessment,handler,2026-11-03 13:05,2026-11-03 13:27
+C-1064,motor,28800,Sent back by supervisor,supervisor,2026-11-03 14:16,2026-11-03 14:19
+C-1064,motor,28800,Assessment,handler,2026-11-03 14:42,2026-11-03 14:53
+C-1064,motor,28800,Supervisor approval,supervisor,2026-11-03 15:20,2026-11-03 15:24
+C-1064,motor,28800,Payment instruction,handler,2026-11-03 15:33,2026-11-03 15:38
+C-1064,motor,28800,Customer letter,handler,2026-11-03 15:40,2026-11-03 15:47
+C-1065,health,77100,Claim received,system,2026-11-03 11:59,2026-11-03 11:59
+C-1065,health,77100,Data entry,handler,2026-11-03 12:18,2026-11-03 12:32
+C-1065,health,77100,Policy check,handler,2026-11-03 12:34,2026-11-03 12:46
+C-1065,health,77100,Document check,handler,2026-11-03 12:49,2026-11-03 12:53
+C-1065,health,77100,Request missing documents,handler,2026-11-03 12:55,2026-11-03 13:01
+C-1065,health,77100,Document check,handler,2026-11-07 12:50,2026-11-07 12:55
+C-1065,health,77100,Assessment,handler,2026-11-07 13:12,2026-11-07 13:32
+C-1065,health,77100,Supervisor approval,supervisor,2026-11-07 14:23,2026-11-07 14:27
+C-1065,health,77100,Payment instruction,handler,2026-11-07 14:38,2026-11-07 14:42
+C-1065,health,77100,Customer letter,handler,2026-11-07 14:55,2026-11-07 15:01
+C-1066,motor,36800,Claim received,system,2026-11-04 10:50,2026-11-04 10:50
+C-1066,motor,36800,Data entry,handler,2026-11-04 11:18,2026-11-04 11:35
+C-1066,motor,36800,Policy check,handler,2026-11-04 11:43,2026-11-04 11:56
+C-1066,motor,36800,Document check,handler,2026-11-04 12:00,2026-11-04 12:09
+C-1066,motor,36800,Assessment,handler,2026-11-04 12:14,2026-11-04 12:30
+C-1066,motor,36800,Supervisor approval,supervisor,2026-11-04 13:23,2026-11-04 13:26
+C-1066,motor,36800,Payment instruction,handler,2026-11-04 13:33,2026-11-04 13:38
+C-1066,motor,36800,Customer letter,handler,2026-11-04 13:44,2026-11-04 13:55
+C-1067,property,45500,Claim received,system,2026-11-05 11:14,2026-11-05 11:14
+C-1067,property,45500,Data entry,handler,2026-11-05 11:30,2026-11-05 11:47
+C-1067,property,45500,Policy check,handler,2026-11-05 11:52,2026-11-05 12:02
+C-1067,property,45500,Document check,handler,2026-11-05 12:07,2026-11-05 12:15
+C-1067,property,45500,Assessment,handler,2026-11-05 12:46,2026-11-05 13:09
+C-1067,property,45500,Supervisor approval,supervisor,2026-11-05 14:22,2026-11-05 14:25
+C-1067,property,45500,Payment instruction,handler,2026-11-05 14:31,2026-11-05 14:37
+C-1067,property,45500,Customer letter,handler,2026-11-05 14:45,2026-11-05 14:54
+C-1068,health,89200,Claim received,system,2026-11-06 11:03,2026-11-06 11:03
+C-1068,health,89200,Data entry,handler,2026-11-06 11:26,2026-11-06 11:42
+C-1068,health,89200,Policy check,handler,2026-11-06 11:47,2026-11-06 12:01
+C-1068,health,89200,Document check,handler,2026-11-06 12:05,2026-11-06 12:13
+C-1068,health,89200,Assessment,handler,2026-11-06 12:43,2026-11-06 13:01
+C-1068,health,89200,Sent back by supervisor,supervisor,2026-11-06 14:10,2026-11-06 14:16
+C-1068,health,89200,Assessment,handler,2026-11-06 14:41,2026-11-06 14:55
+C-1068,health,89200,Supervisor approval,supervisor,2026-11-06 15:27,2026-11-06 15:30
+C-1068,health,89200,Payment instruction,handler,2026-11-06 15:40,2026-11-06 15:46
+C-1068,health,89200,Customer letter,handler,2026-11-06 15:54,2026-11-06 16:02
+C-1069,motor,125600,Claim received,system,2026-11-09 10:05,2026-11-09 10:05
+C-1069,motor,125600,Data entry,handler,2026-11-09 10:32,2026-11-09 10:46
+C-1069,motor,125600,Policy check,handler,2026-11-09 10:52,2026-11-09 11:07
+C-1069,motor,125600,Document check,handler,2026-11-09 11:12,2026-11-09 11:22
+C-1069,motor,125600,Assessment,handler,2026-11-09 11:50,2026-11-09 12:09
+C-1069,motor,125600,Sent back by supervisor,supervisor,2026-11-09 12:40,2026-11-09 12:44
+C-1069,motor,125600,Assessment,handler,2026-11-09 13:09,2026-11-09 13:22
+C-1069,motor,125600,Supervisor approval,supervisor,2026-11-09 14:05,2026-11-09 14:10
+C-1069,motor,125600,Payment instruction,handler,2026-11-09 14:18,2026-11-09 14:22
+C-1069,motor,125600,Customer letter,handler,2026-11-09 14:26,2026-11-09 14:34
+C-1070,motor,110800,Claim received,system,2026-11-10 10:51,2026-11-10 10:51
+C-1070,motor,110800,Data entry,handler,2026-11-10 11:12,2026-11-10 11:27
+C-1070,motor,110800,Policy check,handler,2026-11-10 11:32,2026-11-10 11:53
+C-1070,motor,110800,Document check,handler,2026-11-10 11:56,2026-11-10 12:04
+C-1070,motor,110800,Assessment,handler,2026-11-10 12:33,2026-11-10 12:46
+C-1070,motor,110800,Supervisor approval,supervisor,2026-11-10 13:48,2026-11-10 13:51
+C-1070,motor,110800,Payment instruction,handler,2026-11-10 13:58,2026-11-10 14:01
+C-1070,motor,110800,Customer letter,handler,2026-11-10 14:07,2026-11-10 14:15
+C-1071,property,330100,Claim received,system,2026-11-11 10:27,2026-11-11 10:27
+C-1071,property,330100,Data entry,handler,2026-11-11 10:48,2026-11-11 11:08
+C-1071,property,330100,Policy check,handler,2026-11-11 11:10,2026-11-11 11:26
+C-1071,property,330100,Document check,handler,2026-11-11 11:31,2026-11-11 11:40
+C-1071,property,330100,Assessment,handler,2026-11-11 12:07,2026-11-11 12:25
+C-1071,property,330100,Supervisor approval,supervisor,2026-11-11 13:19,2026-11-11 13:23
+C-1071,property,330100,Payment instruction,handler,2026-11-11 13:33,2026-11-11 13:38
+C-1071,property,330100,Customer letter,handler,2026-11-11 13:44,2026-11-11 13:53
+C-1072,motor,28300,Claim received,system,2026-11-12 11:04,2026-11-12 11:04
+C-1072,motor,28300,Data entry,handler,2026-11-12 11:28,2026-11-12 11:44
+C-1072,motor,28300,Policy check,handler,2026-11-12 11:47,2026-11-12 12:07
+C-1072,motor,28300,Document check,handler,2026-11-12 12:09,2026-11-12 12:16
+C-1072,motor,28300,Request missing documents,handler,2026-11-12 12:17,2026-11-12 12:23
+C-1072,motor,28300,Document check,handler,2026-11-13 10:34,2026-11-13 10:38
+C-1072,motor,28300,Assessment,handler,2026-11-13 11:08,2026-11-13 11:29
+C-1072,motor,28300,Sent back by supervisor,supervisor,2026-11-13 11:50,2026-11-13 11:54
+C-1072,motor,28300,Assessment,handler,2026-11-13 12:16,2026-11-13 12:35
+C-1072,motor,28300,Supervisor approval,supervisor,2026-11-13 13:12,2026-11-13 13:14
+C-1072,motor,28300,Payment instruction,handler,2026-11-13 13:23,2026-11-13 13:28
+C-1072,motor,28300,Customer letter,handler,2026-11-13 13:35,2026-11-13 13:48
+C-1073,health,82700,Claim received,system,2026-11-13 11:46,2026-11-13 11:46
+C-1073,health,82700,Data entry,handler,2026-11-13 11:58,2026-11-13 12:15
+C-1073,health,82700,Policy check,handler,2026-11-13 12:19,2026-11-13 12:33
+C-1073,health,82700,Document check,handler,2026-11-13 12:36,2026-11-13 12:45
+C-1073,health,82700,Assessment,handler,2026-11-13 13:01,2026-11-13 13:18
+C-1073,health,82700,Supervisor approval,supervisor,2026-11-13 13:58,2026-11-13 14:01
+C-1073,health,82700,Payment instruction,handler,2026-11-13 14:04,2026-11-13 14:10
+C-1073,health,82700,Customer letter,handler,2026-11-13 14:20,2026-11-13 14:30
+C-1074,property,428900,Claim received,system,2026-11-16 10:49,2026-11-16 10:49
+C-1074,property,428900,Data entry,handler,2026-11-16 11:09,2026-11-16 11:31
+C-1074,property,428900,Policy check,handler,2026-11-16 11:35,2026-11-16 11:49
+C-1074,property,428900,Document check,handler,2026-11-16 11:53,2026-11-16 11:57
+C-1074,property,428900,Assessment,handler,2026-11-16 12:23,2026-11-16 12:45
+C-1074,property,428900,Supervisor approval,supervisor,2026-11-16 13:26,2026-11-16 13:29
+C-1074,property,428900,Payment instruction,handler,2026-11-16 13:36,2026-11-16 13:42
+C-1074,property,428900,Customer letter,handler,2026-11-16 13:48,2026-11-16 13:57
+C-1075,health,38000,Claim received,system,2026-11-17 11:40,2026-11-17 11:40
+C-1075,health,38000,Data entry,handler,2026-11-17 11:46,2026-11-17 12:04
+C-1075,health,38000,Policy check,handler,2026-11-17 12:07,2026-11-17 12:19
+C-1075,health,38000,Document check,handler,2026-11-17 12:21,2026-11-17 12:28
+C-1075,health,38000,Request missing documents,handler,2026-11-17 12:29,2026-11-17 12:32
+C-1075,health,38000,Document check,handler,2026-11-21 12:22,2026-11-21 12:30
+C-1075,health,38000,Assessment,handler,2026-11-21 12:59,2026-11-21 13:13
+C-1075,health,38000,Supervisor approval,supervisor,2026-11-21 14:10,2026-11-21 14:12
+C-1075,health,38000,Payment instruction,handler,2026-11-21 14:23,2026-11-21 14:28
+C-1075,health,38000,Customer letter,handler,2026-11-21 14:34,2026-11-21 14:47
+C-1076,motor,15300,Claim received,system,2026-11-18 10:56,2026-11-18 10:56
+C-1076,motor,15300,Data entry,handler,2026-11-18 11:08,2026-11-18 11:27
+C-1076,motor,15300,Policy check,handler,2026-11-18 11:30,2026-11-18 11:45
+C-1076,motor,15300,Document check,handler,2026-11-18 11:48,2026-11-18 11:54
+C-1076,motor,15300,Assessment,handler,2026-11-18 12:16,2026-11-18 12:34
+C-1076,motor,15300,Supervisor approval,supervisor,2026-11-18 13:30,2026-11-18 13:34
+C-1076,motor,15300,Payment instruction,handler,2026-11-18 13:42,2026-11-18 13:47
+C-1076,motor,15300,Customer letter,handler,2026-11-18 13:49,2026-11-18 13:55
+C-1077,health,97200,Claim received,system,2026-11-19 11:37,2026-11-19 11:37
+C-1077,health,97200,Data entry,handler,2026-11-19 11:58,2026-11-19 12:14
+C-1077,health,97200,Policy check,handler,2026-11-19 12:18,2026-11-19 12:28
+C-1077,health,97200,Document check,handler,2026-11-19 12:31,2026-11-19 12:37
+C-1077,health,97200,Request missing documents,handler,2026-11-19 12:40,2026-11-19 12:48
+C-1077,health,97200,Document check,handler,2026-11-21 12:53,2026-11-21 12:59
+C-1077,health,97200,Assessment,handler,2026-11-21 13:04,2026-11-21 13:23
+C-1077,health,97200,Supervisor approval,supervisor,2026-11-21 13:49,2026-11-21 13:52
+C-1077,health,97200,Payment instruction,handler,2026-11-21 14:03,2026-11-21 14:09
+C-1077,health,97200,Customer letter,handler,2026-11-21 14:15,2026-11-21 14:25
+C-1078,health,33500,Claim received,system,2026-11-20 10:09,2026-11-20 10:09
+C-1078,health,33500,Data entry,handler,2026-11-20 10:28,2026-11-20 10:47
+C-1078,health,33500,Policy check,handler,2026-11-20 10:53,2026-11-20 11:08
+C-1078,health,33500,Document check,handler,2026-11-20 11:10,2026-11-20 11:19
+C-1078,health,33500,Assessment,handler,2026-11-20 11:43,2026-11-20 12:04
+C-1078,health,33500,Supervisor approval,supervisor,2026-11-20 12:53,2026-11-20 12:58
+C-1078,health,33500,Payment instruction,handler,2026-11-20 13:02,2026-11-20 13:08
+C-1078,health,33500,Customer letter,handler,2026-11-20 13:15,2026-11-20 13:24
+C-1079,health,102000,Claim received,system,2026-11-23 10:44,2026-11-23 10:44
+C-1079,health,102000,Data entry,handler,2026-11-23 11:00,2026-11-23 11:21
+C-1079,health,102000,Policy check,handler,2026-11-23 11:23,2026-11-23 11:34
+C-1079,health,102000,Document check,handler,2026-11-23 11:36,2026-11-23 11:45
+C-1079,health,102000,Assessment,handler,2026-11-23 12:31,2026-11-23 12:53
+C-1079,health,102000,Supervisor approval,supervisor,2026-11-23 13:14,2026-11-23 13:17
+C-1079,health,102000,Payment instruction,handler,2026-11-23 13:29,2026-11-23 13:35
+C-1079,health,102000,Customer letter,handler,2026-11-23 13:40,2026-11-23 13:47
+C-1080,property,36200,Claim received,system,2026-11-24 11:44,2026-11-24 11:44
+C-1080,property,36200,Data entry,handler,2026-11-24 12:09,2026-11-24 12:31
+C-1080,property,36200,Policy check,handler,2026-11-24 12:36,2026-11-24 12:53
+C-1080,property,36200,Document check,handler,2026-11-24 12:56,2026-11-24 13:02
+C-1080,property,36200,Assessment,handler,2026-11-24 13:52,2026-11-24 14:12
+C-1080,property,36200,Supervisor approval,supervisor,2026-11-24 15:14,2026-11-24 15:19
+C-1080,property,36200,Payment instruction,handler,2026-11-24 15:28,2026-11-24 15:34
+C-1080,property,36200,Customer letter,handler,2026-11-24 15:38,2026-11-24 15:47
+C-1081,health,57100,Claim received,system,2026-11-25 11:34,2026-11-25 11:34
+C-1081,health,57100,Data entry,handler,2026-11-25 11:52,2026-11-25 12:05
+C-1081,health,57100,Policy check,handler,2026-11-25 12:08,2026-11-25 12:25
+C-1081,health,57100,Document check,handler,2026-11-25 12:28,2026-11-25 12:33
+C-1081,health,57100,Assessment,handler,2026-11-25 12:58,2026-11-25 13:16
+C-1081,health,57100,Supervisor approval,supervisor,2026-11-25 14:05,2026-11-25 14:09
+C-1081,health,57100,Payment instruction,handler,2026-11-25 14:19,2026-11-25 14:24
+C-1081,health,57100,Customer letter,handler,2026-11-25 14:36,2026-11-25 14:46
+C-1082,health,46000,Claim received,system,2026-11-26 09:41,2026-11-26 09:41
+C-1082,health,46000,Data entry,handler,2026-11-26 10:12,2026-11-26 10:29
+C-1082,health,46000,Policy check,handler,2026-11-26 10:33,2026-11-26 10:44
+C-1082,health,46000,Document check,handler,2026-11-26 10:48,2026-11-26 10:55
+C-1082,health,46000,Assessment,handler,2026-11-26 11:34,2026-11-26 11:58
+C-1082,health,46000,Supervisor approval,supervisor,2026-11-26 13:07,2026-11-26 13:12
+C-1082,health,46000,Payment instruction,handler,2026-11-26 13:20,2026-11-26 13:27
+C-1082,health,46000,Customer letter,handler,2026-11-26 13:28,2026-11-26 13:36
+C-1083,health,85500,Claim received,system,2026-11-27 11:17,2026-11-27 11:17
+C-1083,health,85500,Data entry,handler,2026-11-27 11:59,2026-11-27 12:20
+C-1083,health,85500,Policy check,handler,2026-11-27 12:25,2026-11-27 12:40
+C-1083,health,85500,Document check,handler,2026-11-27 12:42,2026-11-27 12:46
+C-1083,health,85500,Assessment,handler,2026-11-27 13:18,2026-11-27 13:34
+C-1083,health,85500,Supervisor approval,supervisor,2026-11-27 14:18,2026-11-27 14:23
+C-1083,health,85500,Payment instruction,handler,2026-11-27 14:38,2026-11-27 14:43
+C-1083,health,85500,Customer letter,handler,2026-11-27 14:46,2026-11-27 14:57
+C-1084,property,76100,Claim received,system,2026-11-30 10:59,2026-11-30 10:59
+C-1084,property,76100,Data entry,handler,2026-11-30 11:15,2026-11-30 11:39
+C-1084,property,76100,Policy check,handler,2026-11-30 11:46,2026-11-30 12:01
+C-1084,property,76100,Document check,handler,2026-11-30 12:04,2026-11-30 12:11
+C-1084,property,76100,Assessment,handler,2026-11-30 12:49,2026-11-30 13:10
+C-1084,property,76100,Sent back by supervisor,supervisor,2026-11-30 13:32,2026-11-30 13:34
+C-1084,property,76100,Assessment,handler,2026-11-30 13:48,2026-11-30 13:58
+C-1084,property,76100,Supervisor approval,supervisor,2026-11-30 14:54,2026-11-30 14:57
+C-1084,property,76100,Payment instruction,handler,2026-11-30 15:06,2026-11-30 15:12
+C-1084,property,76100,Customer letter,handler,2026-11-30 15:19,2026-11-30 15:31
+C-1085,property,98600,Claim received,system,2026-11-02 11:16,2026-11-02 11:16
+C-1085,property,98600,Data entry,handler,2026-11-02 11:19,2026-11-02 11:34
+C-1085,property,98600,Policy check,handler,2026-11-02 11:38,2026-11-02 11:54
+C-1085,property,98600,Document check,handler,2026-11-02 11:56,2026-11-02 12:08
+C-1085,property,98600,Assessment,handler,2026-11-02 12:29,2026-11-02 12:50
+C-1085,property,98600,Supervisor approval,supervisor,2026-11-02 13:31,2026-11-02 13:35
+C-1085,property,98600,Payment instruction,handler,2026-11-02 13:39,2026-11-02 13:45
+C-1085,property,98600,Customer letter,handler,2026-11-02 13:55,2026-11-02 14:02
+C-1086,travel,19600,Claim received,system,2026-11-03 11:46,2026-11-03 11:46
+C-1086,travel,19600,Data entry,handler,2026-11-03 12:03,2026-11-03 12:30
+C-1086,travel,19600,Policy check,handler,2026-11-03 12:31,2026-11-03 12:49
+C-1086,travel,19600,Document check,handler,2026-11-03 12:52,2026-11-03 12:58
+C-1086,travel,19600,Assessment,handler,2026-11-03 13:32,2026-11-03 13:51
+C-1086,travel,19600,Supervisor approval,supervisor,2026-11-03 14:49,2026-11-03 14:53
+C-1086,travel,19600,Payment instruction,handler,2026-11-03 15:05,2026-11-03 15:10
+C-1086,travel,19600,Customer letter,handler,2026-11-03 15:15,2026-11-03 15:26
+C-1087,health,44300,Claim received,system,2026-11-04 10:23,2026-11-04 10:23
+C-1087,health,44300,Data entry,handler,2026-11-04 10:43,2026-11-04 11:03
+C-1087,health,44300,Policy check,handler,2026-11-04 11:08,2026-11-04 11:22
+C-1087,health,44300,Document check,handler,2026-11-04 11:25,2026-11-04 11:36
+C-1087,health,44300,Assessment,handler,2026-11-04 11:51,2026-11-04 12:10
+C-1087,health,44300,Supervisor approval,supervisor,2026-11-04 13:06,2026-11-04 13:12
+C-1087,health,44300,Payment instruction,handler,2026-11-04 13:17,2026-11-04 13:21
+C-1087,health,44300,Customer letter,handler,2026-11-04 13:27,2026-11-04 13:36
+C-1088,travel,43300,Claim received,system,2026-11-05 09:49,2026-11-05 09:49
+C-1088,travel,43300,Data entry,handler,2026-11-05 09:54,2026-11-05 10:09
+C-1088,travel,43300,Policy check,handler,2026-11-05 10:14,2026-11-05 10:27
+C-1088,travel,43300,Document check,handler,2026-11-05 10:31,2026-11-05 10:39
+C-1088,travel,43300,Assessment,handler,2026-11-05 11:11,2026-11-05 11:23
+C-1088,travel,43300,Supervisor approval,supervisor,2026-11-05 11:54,2026-11-05 12:00
+C-1088,travel,43300,Payment instruction,handler,2026-11-05 12:07,2026-11-05 12:14
+C-1088,travel,43300,Customer letter,handler,2026-11-05 12:18,2026-11-05 12:24
+C-1089,motor,20100,Claim received,system,2026-11-06 11:24,2026-11-06 11:24
+C-1089,motor,20100,Data entry,handler,2026-11-06 11:51,2026-11-06 12:05
+C-1089,motor,20100,Policy check,handler,2026-11-06 12:08,2026-11-06 12:23
+C-1089,motor,20100,Document check,handler,2026-11-06 12:24,2026-11-06 12:32
+C-1089,motor,20100,Assessment,handler,2026-11-06 12:51,2026-11-06 13:12
+C-1089,motor,20100,Supervisor approval,supervisor,2026-11-06 14:01,2026-11-06 14:05
+C-1089,motor,20100,Payment instruction,handler,2026-11-06 14:15,2026-11-06 14:20
+C-1089,motor,20100,Customer letter,handler,2026-11-06 14:28,2026-11-06 14:35
+C-1090,motor,79100,Claim received,system,2026-11-09 11:04,2026-11-09 11:04
+C-1090,motor,79100,Data entry,handler,2026-11-09 11:31,2026-11-09 11:44
+C-1090,motor,79100,Policy check,handler,2026-11-09 11:46,2026-11-09 11:57
+C-1090,motor,79100,Document check,handler,2026-11-09 11:58,2026-11-09 12:05
+C-1090,motor,79100,Assessment,handler,2026-11-09 12:18,2026-11-09 12:36
+C-1090,motor,79100,Supervisor approval,supervisor,2026-11-09 13:03,2026-11-09 13:06
+C-1090,motor,79100,Payment instruction,handler,2026-11-09 13:12,2026-11-09 13:16
+C-1090,motor,79100,Customer letter,handler,2026-11-09 13:17,2026-11-09 13:27
+C-1091,property,30800,Claim received,system,2026-11-10 11:05,2026-11-10 11:05
+C-1091,property,30800,Data entry,handler,2026-11-10 11:16,2026-11-10 11:37
+C-1091,property,30800,Policy check,handler,2026-11-10 11:40,2026-11-10 11:52
+C-1091,property,30800,Document check,handler,2026-11-10 11:56,2026-11-10 12:01
+C-1091,property,30800,Assessment,handler,2026-11-10 12:40,2026-11-10 12:54
+C-1091,property,30800,Supervisor approval,supervisor,2026-11-10 13:28,2026-11-10 13:31
+C-1091,property,30800,Payment instruction,handler,2026-11-10 13:38,2026-11-10 13:42
+C-1091,property,30800,Customer letter,handler,2026-11-10 13:49,2026-11-10 14:00
+C-1092,motor,20700,Claim received,system,2026-11-11 11:25,2026-11-11 11:25
+C-1092,motor,20700,Data entry,handler,2026-11-11 11:44,2026-11-11 12:09
+C-1092,motor,20700,Policy check,handler,2026-11-11 12:14,2026-11-11 12:32
+C-1092,motor,20700,Document check,handler,2026-11-11 12:36,2026-11-11 12:44
+C-1092,motor,20700,Request missing documents,handler,2026-11-11 12:45,2026-11-11 12:50
+C-1092,motor,20700,Document check,handler,2026-11-13 12:20,2026-11-13 12:25
+C-1092,motor,20700,Assessment,handler,2026-11-13 12:46,2026-11-13 13:08
+C-1092,motor,20700,Supervisor approval,supervisor,2026-11-13 13:51,2026-11-13 13:55
+C-1092,motor,20700,Payment instruction,handler,2026-11-13 13:57,2026-11-13 14:03
+C-1092,motor,20700,Customer letter,handler,2026-11-13 14:10,2026-11-13 14:16
+C-1093,health,45200,Claim received,system,2026-11-12 11:08,2026-11-12 11:08
+C-1093,health,45200,Data entry,handler,2026-11-12 11:19,2026-11-12 11:32
+C-1093,health,45200,Policy check,handler,2026-11-12 11:37,2026-11-12 11:50
+C-1093,health,45200,Document check,handler,2026-11-12 11:53,2026-11-12 11:59
+C-1093,health,45200,Request missing documents,handler,2026-11-12 12:02,2026-11-12 12:09
+C-1093,health,45200,Document check,handler,2026-11-15 11:57,2026-11-15 12:04
+C-1093,health,45200,Assessment,handler,2026-11-15 12:28,2026-11-15 12:43
+C-1093,health,45200,Supervisor approval,supervisor,2026-11-15 13:33,2026-11-15 13:37
+C-1093,health,45200,Payment instruction,handler,2026-11-15 13:41,2026-11-15 13:46
+C-1093,health,45200,Customer letter,handler,2026-11-15 13:53,2026-11-15 14:04
+C-1094,travel,43300,Claim received,system,2026-11-13 10:48,2026-11-13 10:48
+C-1094,travel,43300,Data entry,handler,2026-11-13 11:01,2026-11-13 11:17
+C-1094,travel,43300,Policy check,handler,2026-11-13 11:20,2026-11-13 11:34
+C-1094,travel,43300,Document check,handler,2026-11-13 11:39,2026-11-13 11:50
+C-1094,travel,43300,Assessment,handler,2026-11-13 12:34,2026-11-13 13:03
+C-1094,travel,43300,Supervisor approval,supervisor,2026-11-13 13:50,2026-11-13 13:53
+C-1094,travel,43300,Payment instruction,handler,2026-11-13 13:59,2026-11-13 14:04
+C-1094,travel,43300,Customer letter,handler,2026-11-13 14:10,2026-11-13 14:17
+C-1095,motor,49900,Claim received,system,2026-11-16 10:14,2026-11-16 10:14
+C-1095,motor,49900,Data entry,handler,2026-11-16 10:27,2026-11-16 10:43
+C-1095,motor,49900,Policy check,handler,2026-11-16 10:50,2026-11-16 11:02
+C-1095,motor,49900,Document check,handler,2026-11-16 11:06,2026-11-16 11:10
+C-1095,motor,49900,Assessment,handler,2026-11-16 11:39,2026-11-16 12:03
+C-1095,motor,49900,Supervisor approval,supervisor,2026-11-16 13:01,2026-11-16 13:04
+C-1095,motor,49900,Payment instruction,handler,2026-11-16 13:13,2026-11-16 13:18
+C-1095,motor,49900,Customer letter,handler,2026-11-16 13:23,2026-11-16 13:35
+C-1096,motor,81400,Claim received,system,2026-11-17 10:44,2026-11-17 10:44
+C-1096,motor,81400,Data entry,handler,2026-11-17 11:17,2026-11-17 11:36
+C-1096,motor,81400,Policy check,handler,2026-11-17 11:42,2026-11-17 11:55
+C-1096,motor,81400,Document check,handler,2026-11-17 11:59,2026-11-17 12:10
+C-1096,motor,81400,Request missing documents,handler,2026-11-17 12:13,2026-11-17 12:21
+C-1096,motor,81400,Document check,handler,2026-11-19 13:56,2026-11-19 14:02
+C-1096,motor,81400,Assessment,handler,2026-11-19 14:25,2026-11-19 14:46
+C-1096,motor,81400,Supervisor approval,supervisor,2026-11-19 15:27,2026-11-19 15:31
+C-1096,motor,81400,Payment instruction,handler,2026-11-19 15:36,2026-11-19 15:39
+C-1096,motor,81400,Customer letter,handler,2026-11-19 15:43,2026-11-19 15:53
+C-1097,property,92000,Claim received,system,2026-11-18 09:45,2026-11-18 09:45
+C-1097,property,92000,Data entry,handler,2026-11-18 10:11,2026-11-18 10:34
+C-1097,property,92000,Policy check,handler,2026-11-18 10:41,2026-11-18 10:56
+C-1097,property,92000,Document check,handler,2026-11-18 11:00,2026-11-18 11:11
+C-1097,property,92000,Assessment,handler,2026-11-18 11:36,2026-11-18 11:50
+C-1097,property,92000,Supervisor approval,supervisor,2026-11-18 12:49,2026-11-18 12:53
+C-1097,property,92000,Payment instruction,handler,2026-11-18 13:00,2026-11-18 13:04
+C-1097,property,92000,Customer letter,handler,2026-11-18 13:16,2026-11-18 13:25
+C-1098,motor,75100,Claim received,system,2026-11-19 10:54,2026-11-19 10:54
+C-1098,motor,75100,Data entry,handler,2026-11-19 11:09,2026-11-19 11:26
+C-1098,motor,75100,Policy check,handler,2026-11-19 11:32,2026-11-19 11:51
+C-1098,motor,75100,Document check,handler,2026-11-19 11:53,2026-11-19 12:01
+C-1098,motor,75100,Assessment,handler,2026-11-19 12:32,2026-11-19 12:49
+C-1098,motor,75100,Supervisor approval,supervisor,2026-11-19 13:23,2026-11-19 13:28
+C-1098,motor,75100,Payment instruction,handler,2026-11-19 13:40,2026-11-19 13:45
+C-1098,motor,75100,Customer letter,handler,2026-11-19 13:52,2026-11-19 14:02
+C-1099,motor,83100,Claim received,system,2026-11-20 09:30,2026-11-20 09:30
+C-1099,motor,83100,Data entry,handler,2026-11-20 09:49,2026-11-20 10:03
+C-1099,motor,83100,Policy check,handler,2026-11-20 10:06,2026-11-20 10:19
+C-1099,motor,83100,Document check,handler,2026-11-20 10:21,2026-11-20 10:30
+C-1099,motor,83100,Assessment,handler,2026-11-20 10:48,2026-11-20 11:15
+C-1099,motor,83100,Supervisor approval,supervisor,2026-11-20 12:03,2026-11-20 12:06
+C-1099,motor,83100,Payment instruction,handler,2026-11-20 12:13,2026-11-20 12:18
+C-1099,motor,83100,Customer letter,handler,2026-11-20 12:28,2026-11-20 12:36
+C-1100,travel,39100,Claim received,system,2026-11-23 10:18,2026-11-23 10:18
+C-1100,travel,39100,Data entry,handler,2026-11-23 10:37,2026-11-23 10:45
+C-1100,travel,39100,Policy check,handler,2026-11-23 10:46,2026-11-23 10:56
+C-1100,travel,39100,Document check,handler,2026-11-23 10:58,2026-11-23 11:05
+C-1100,travel,39100,Assessment,handler,2026-11-23 11:34,2026-11-23 11:57
+C-1100,travel,39100,Supervisor approval,supervisor,2026-11-23 12:27,2026-11-23 12:30
+C-1100,travel,39100,Payment instruction,handler,2026-11-23 12:40,2026-11-23 12:45
+C-1100,travel,39100,Customer letter,handler,2026-11-23 12:47,2026-11-23 12:59
+C-1101,health,52200,Claim received,system,2026-11-24 10:53,2026-11-24 10:53
+C-1101,health,52200,Data entry,handler,2026-11-24 11:13,2026-11-24 11:27
+C-1101,health,52200,Policy check,handler,2026-11-24 11:30,2026-11-24 11:40
+C-1101,health,52200,Document check,handler,2026-11-24 11:43,2026-11-24 11:54
+C-1101,health,52200,Assessment,handler,2026-11-24 12:14,2026-11-24 12:34
+C-1101,health,52200,Supervisor approval,supervisor,2026-11-24 13:21,2026-11-24 13:27
+C-1101,health,52200,Payment instruction,handler,2026-11-24 13:34,2026-11-24 13:37
+C-1101,health,52200,Customer letter,handler,2026-11-24 13:38,2026-11-24 13:48
+C-1102,health,59600,Claim received,system,2026-11-25 11:55,2026-11-25 11:55
+C-1102,health,59600,Data entry,handler,2026-11-25 12:23,2026-11-25 12:40
+C-1102,health,59600,Policy check,handler,2026-11-25 12:45,2026-11-25 13:02
+C-1102,health,59600,Document check,handler,2026-11-25 13:06,2026-11-25 13:15
+C-1102,health,59600,Assessment,handler,2026-11-25 13:45,2026-11-25 14:07
+C-1102,health,59600,Supervisor approval,supervisor,2026-11-25 14:55,2026-11-25 15:00
+C-1102,health,59600,Payment instruction,handler,2026-11-25 15:08,2026-11-25 15:14
+C-1102,health,59600,Customer letter,handler,2026-11-25 15:19,2026-11-25 15:31
+C-1103,health,30800,Claim received,system,2026-11-26 10:55,2026-11-26 10:55
+C-1103,health,30800,Data entry,handler,2026-11-26 11:19,2026-11-26 11:34
+C-1103,health,30800,Policy check,handler,2026-11-26 11:36,2026-11-26 11:56
+C-1103,health,30800,Document check,handler,2026-11-26 11:58,2026-11-26 12:08
+C-1103,health,30800,Assessment,handler,2026-11-26 12:16,2026-11-26 12:37
+C-1103,health,30800,Supervisor approval,supervisor,2026-11-26 13:08,2026-11-26 13:10
+C-1103,health,30800,Payment instruction,handler,2026-11-26 13:22,2026-11-26 13:27
+C-1103,health,30800,Customer letter,handler,2026-11-26 13:34,2026-11-26 13:43
+C-1104,health,35400,Claim received,system,2026-11-27 10:26,2026-11-27 10:26
+C-1104,health,35400,Data entry,handler,2026-11-27 10:50,2026-11-27 11:01
+C-1104,health,35400,Policy check,handler,2026-11-27 11:04,2026-11-27 11:10
+C-1104,health,35400,Document check,handler,2026-11-27 11:13,2026-11-27 11:21
+C-1104,health,35400,Request missing documents,handler,2026-11-27 11:24,2026-11-27 11:29
+C-1104,health,35400,Document check,handler,2026-12-01 14:16,2026-12-01 14:23
+C-1104,health,35400,Assessment,handler,2026-12-01 14:44,2026-12-01 15:04
+C-1104,health,35400,Supervisor approval,supervisor,2026-12-01 15:23,2026-12-01 15:26
+C-1104,health,35400,Payment instruction,handler,2026-12-01 15:33,2026-12-01 15:39
+C-1104,health,35400,Customer letter,handler,2026-12-01 15:42,2026-12-01 15:52
+C-1105,health,81000,Claim received,system,2026-11-30 10:00,2026-11-30 10:00
+C-1105,health,81000,Data entry,handler,2026-11-30 10:11,2026-11-30 10:28
+C-1105,health,81000,Policy check,handler,2026-11-30 10:31,2026-11-30 10:45
+C-1105,health,81000,Document check,handler,2026-11-30 10:50,2026-11-30 10:56
+C-1105,health,81000,Request missing documents,handler,2026-11-30 10:57,2026-11-30 11:06
+C-1105,health,81000,Document check,handler,2026-12-04 12:03,2026-12-04 12:08
+C-1105,health,81000,Assessment,handler,2026-12-04 12:39,2026-12-04 13:04
+C-1105,health,81000,Supervisor approval,supervisor,2026-12-04 13:49,2026-12-04 13:54
+C-1105,health,81000,Payment instruction,handler,2026-12-04 14:01,2026-12-04 14:06
+C-1105,health,81000,Customer letter,handler,2026-12-04 14:15,2026-12-04 14:24
+C-1106,property,82600,Claim received,system,2026-11-02 10:29,2026-11-02 10:29
+C-1106,property,82600,Data entry,handler,2026-11-02 10:39,2026-11-02 10:58
+C-1106,property,82600,Policy check,handler,2026-11-02 11:01,2026-11-02 11:13
+C-1106,property,82600,Document check,handler,2026-11-02 11:18,2026-11-02 11:25
+C-1106,property,82600,Assessment,handler,2026-11-02 12:09,2026-11-02 12:33
+C-1106,property,82600,Supervisor approval,supervisor,2026-11-02 13:31,2026-11-02 13:36
+C-1106,property,82600,Payment instruction,handler,2026-11-02 13:45,2026-11-02 13:51
+C-1106,property,82600,Customer letter,handler,2026-11-02 13:57,2026-11-02 14:07
+C-1107,motor,63400,Claim received,system,2026-11-03 11:05,2026-11-03 11:05
+C-1107,motor,63400,Data entry,handler,2026-11-03 11:26,2026-11-03 11:44
+C-1107,motor,63400,Policy check,handler,2026-11-03 11:47,2026-11-03 11:58
+C-1107,motor,63400,Document check,handler,2026-11-03 11:59,2026-11-03 12:08
+C-1107,motor,63400,Assessment,handler,2026-11-03 12:28,2026-11-03 12:39
+C-1107,motor,63400,Supervisor approval,supervisor,2026-11-03 13:46,2026-11-03 13:50
+C-1107,motor,63400,Payment instruction,handler,2026-11-03 13:59,2026-11-03 14:06
+C-1107,motor,63400,Customer letter,handler,2026-11-03 14:09,2026-11-03 14:21
+C-1108,travel,42700,Claim received,system,2026-11-04 11:05,2026-11-04 11:05
+C-1108,travel,42700,Data entry,handler,2026-11-04 11:21,2026-11-04 11:40
+C-1108,travel,42700,Policy check,handler,2026-11-04 11:46,2026-11-04 12:00
+C-1108,travel,42700,Document check,handler,2026-11-04 12:04,2026-11-04 12:13
+C-1108,travel,42700,Assessment,handler,2026-11-04 12:35,2026-11-04 12:44
+C-1108,travel,42700,Sent back by supervisor,supervisor,2026-11-04 13:35,2026-11-04 13:39
+C-1108,travel,42700,Assessment,handler,2026-11-04 14:02,2026-11-04 14:10
+C-1108,travel,42700,Supervisor approval,supervisor,2026-11-04 15:02,2026-11-04 15:06
+C-1108,travel,42700,Payment instruction,handler,2026-11-04 15:11,2026-11-04 15:16
+C-1108,travel,42700,Customer letter,handler,2026-11-04 15:20,2026-11-04 15:27
+C-1109,health,40400,Claim received,system,2026-11-05 10:20,2026-11-05 10:20
+C-1109,health,40400,Data entry,handler,2026-11-05 10:46,2026-11-05 11:03
+C-1109,health,40400,Policy check,handler,2026-11-05 11:06,2026-11-05 11:19
+C-1109,health,40400,Document check,handler,2026-11-05 11:21,2026-11-05 11:29
+C-1109,health,40400,Assessment,handler,2026-11-05 11:44,2026-11-05 11:57
+C-1109,health,40400,Supervisor approval,supervisor,2026-11-05 12:55,2026-11-05 12:57
+C-1109,health,40400,Payment instruction,handler,2026-11-05 13:03,2026-11-05 13:06
+C-1109,health,40400,Customer letter,handler,2026-11-05 13:08,2026-11-05 13:18
+C-1110,motor,15900,Claim received,system,2026-11-06 10:34,2026-11-06 10:34
+C-1110,motor,15900,Data entry,handler,2026-11-06 10:35,2026-11-06 10:54
+C-1110,motor,15900,Policy check,handler,2026-11-06 10:55,2026-11-06 11:08
+C-1110,motor,15900,Document check,handler,2026-11-06 11:11,2026-11-06 11:16
+C-1110,motor,15900,Assessment,handler,2026-11-06 11:31,2026-11-06 11:47
+C-1110,motor,15900,Supervisor approval,supervisor,2026-11-06 12:46,2026-11-06 12:50
+C-1110,motor,15900,Payment instruction,handler,2026-11-06 13:00,2026-11-06 13:05
+C-1110,motor,15900,Customer letter,handler,2026-11-06 13:12,2026-11-06 13:19
+C-1111,motor,23400,Claim received,system,2026-11-09 11:18,2026-11-09 11:18
+C-1111,motor,23400,Data entry,handler,2026-11-09 11:46,2026-11-09 12:03
+C-1111,motor,23400,Policy check,handler,2026-11-09 12:07,2026-11-09 12:28
+C-1111,motor,23400,Document check,handler,2026-11-09 12:31,2026-11-09 12:41
+C-1111,motor,23400,Assessment,handler,2026-11-09 13:12,2026-11-09 13:27
+C-1111,motor,23400,Supervisor approval,supervisor,2026-11-09 14:37,2026-11-09 14:42
+C-1111,motor,23400,Payment instruction,handler,2026-11-09 14:49,2026-11-09 14:54
+C-1111,motor,23400,Customer letter,handler,2026-11-09 15:00,2026-11-09 15:11
+C-1112,motor,73200,Claim received,system,2026-11-10 09:57,2026-11-10 09:57
+C-1112,motor,73200,Data entry,handler,2026-11-10 10:01,2026-11-10 10:23
+C-1112,motor,73200,Policy check,handler,2026-11-10 10:28,2026-11-10 10:44
+C-1112,motor,73200,Document check,handler,2026-11-10 10:48,2026-11-10 10:58
+C-1112,motor,73200,Request missing documents,handler,2026-11-10 10:59,2026-11-10 11:06
+C-1112,motor,73200,Document check,handler,2026-11-14 09:59,2026-11-14 10:04
+C-1112,motor,73200,Assessment,handler,2026-11-14 10:20,2026-11-14 10:38
+C-1112,motor,73200,Supervisor approval,supervisor,2026-11-14 11:21,2026-11-14 11:26
+C-1112,motor,73200,Payment instruction,handler,2026-11-14 11:32,2026-11-14 11:36
+C-1112,motor,73200,Customer letter,handler,2026-11-14 11:47,2026-11-14 11:53
+C-1113,property,78600,Claim received,system,2026-11-11 10:57,2026-11-11 10:57
+C-1113,property,78600,Data entry,handler,2026-11-11 11:27,2026-11-11 11:41
+C-1113,property,78600,Policy check,handler,2026-11-11 11:48,2026-11-11 12:01
+C-1113,property,78600,Document check,handler,2026-11-11 12:06,2026-11-11 12:16
+C-1113,property,78600,Assessment,handler,2026-11-11 12:44,2026-11-11 12:58
+C-1113,property,78600,Supervisor approval,supervisor,2026-11-11 13:39,2026-11-11 13:44
+C-1113,property,78600,Payment instruction,handler,2026-11-11 13:53,2026-11-11 13:58
+C-1113,property,78600,Customer letter,handler,2026-11-11 14:06,2026-11-11 14:14
+C-1114,property,211100,Claim received,system,2026-11-12 09:55,2026-11-12 09:55
+C-1114,property,211100,Data entry,handler,2026-11-12 10:15,2026-11-12 10:21
+C-1114,property,211100,Policy check,handler,2026-11-12 10:26,2026-11-12 10:40
+C-1114,property,211100,Document check,handler,2026-11-12 10:44,2026-11-12 10:52
+C-1114,property,211100,Request missing documents,handler,2026-11-12 10:56,2026-11-12 11:00
+C-1114,property,211100,Document check,handler,2026-11-15 09:55,2026-11-15 10:01
+C-1114,property,211100,Assessment,handler,2026-11-15 10:27,2026-11-15 10:46
+C-1114,property,211100,Supervisor approval,supervisor,2026-11-15 12:00,2026-11-15 12:05
+C-1114,property,211100,Payment instruction,handler,2026-11-15 12:17,2026-11-15 12:19
+C-1114,property,211100,Customer letter,handler,2026-11-15 12:24,2026-11-15 12:29
+C-1115,health,26500,Claim received,system,2026-11-13 09:48,2026-11-13 09:48
+C-1115,health,26500,Data entry,handler,2026-11-13 10:12,2026-11-13 10:28
+C-1115,health,26500,Policy check,handler,2026-11-13 10:33,2026-11-13 10:48
+C-1115,health,26500,Document check,handler,2026-11-13 10:53,2026-11-13 11:02
+C-1115,health,26500,Assessment,handler,2026-11-13 11:11,2026-11-13 11:33
+C-1115,health,26500,Supervisor approval,supervisor,2026-11-13 12:36,2026-11-13 12:40
+C-1115,health,26500,Payment instruction,handler,2026-11-13 12:54,2026-11-13 13:00
+C-1115,health,26500,Customer letter,handler,2026-11-13 13:03,2026-11-13 13:12
+C-1116,health,286000,Claim received,system,2026-11-16 10:14,2026-11-16 10:14
+C-1116,health,286000,Data entry,handler,2026-11-16 10:40,2026-11-16 10:57
+C-1116,health,286000,Policy check,handler,2026-11-16 11:02,2026-11-16 11:14
+C-1116,health,286000,Document check,handler,2026-11-16 11:17,2026-11-16 11:25
+C-1116,health,286000,Request missing documents,handler,2026-11-16 11:26,2026-11-16 11:31
+C-1116,health,286000,Document check,handler,2026-11-19 11:58,2026-11-19 12:03
+C-1116,health,286000,Assessment,handler,2026-11-19 12:12,2026-11-19 12:36
+C-1116,health,286000,Supervisor approval,supervisor,2026-11-19 13:27,2026-11-19 13:31
+C-1116,health,286000,Payment instruction,handler,2026-11-19 13:41,2026-11-19 13:47
+C-1116,health,286000,Customer letter,handler,2026-11-19 13:52,2026-11-19 13:59
+C-1117,health,98300,Claim received,system,2026-11-17 11:54,2026-11-17 11:54
+C-1117,health,98300,Data entry,handler,2026-11-17 12:04,2026-11-17 12:14
+C-1117,health,98300,Policy check,handler,2026-11-17 12:17,2026-11-17 12:27
+C-1117,health,98300,Document check,handler,2026-11-17 12:29,2026-11-17 12:40
+C-1117,health,98300,Assessment,handler,2026-11-17 13:05,2026-11-17 13:21
+C-1117,health,98300,Supervisor approval,supervisor,2026-11-17 14:06,2026-11-17 14:11
+C-1117,health,98300,Payment instruction,handler,2026-11-17 14:23,2026-11-17 14:30
+C-1117,health,98300,Customer letter,handler,2026-11-17 14:35,2026-11-17 14:45
+C-1118,health,29600,Claim received,system,2026-11-18 11:08,2026-11-18 11:08
+C-1118,health,29600,Data entry,handler,2026-11-18 11:20,2026-11-18 11:29
+C-1118,health,29600,Policy check,handler,2026-11-18 11:34,2026-11-18 11:50
+C-1118,health,29600,Document check,handler,2026-11-18 11:53,2026-11-18 11:59
+C-1118,health,29600,Assessment,handler,2026-11-18 12:12,2026-11-18 12:30
+C-1118,health,29600,Supervisor approval,supervisor,2026-11-18 13:05,2026-11-18 13:08
+C-1118,health,29600,Payment instruction,handler,2026-11-18 13:17,2026-11-18 13:20
+C-1118,health,29600,Customer letter,handler,2026-11-18 13:27,2026-11-18 13:39
+C-1119,health,29100,Claim received,system,2026-11-19 10:17,2026-11-19 10:17
+C-1119,health,29100,Data entry,handler,2026-11-19 10:44,2026-11-19 11:00
+C-1119,health,29100,Policy check,handler,2026-11-19 11:08,2026-11-19 11:22
+C-1119,health,29100,Document check,handler,2026-11-19 11:25,2026-11-19 11:37
+C-1119,health,29100,Assessment,handler,2026-11-19 11:51,2026-11-19 12:10
+C-1119,health,29100,Supervisor approval,supervisor,2026-11-19 13:24,2026-11-19 13:29
+C-1119,health,29100,Payment instruction,handler,2026-11-19 13:40,2026-11-19 13:43
+C-1119,health,29100,Customer letter,handler,2026-11-19 13:50,2026-11-19 13:57
+C-1120,travel,31200,Claim received,system,2026-11-20 11:11,2026-11-20 11:11
+C-1120,travel,31200,Data entry,handler,2026-11-20 11:39,2026-11-20 11:59
+C-1120,travel,31200,Policy check,handler,2026-11-20 12:03,2026-11-20 12:15
+C-1120,travel,31200,Document check,handler,2026-11-20 12:17,2026-11-20 12:24
+C-1120,travel,31200,Request missing documents,handler,2026-11-20 12:27,2026-11-20 12:35
+C-1120,travel,31200,Document check,handler,2026-11-21 12:46,2026-11-21 12:50
+C-1120,travel,31200,Assessment,handler,2026-11-21 13:10,2026-11-21 13:28
+C-1120,travel,31200,Supervisor approval,supervisor,2026-11-21 14:05,2026-11-21 14:08
+C-1120,travel,31200,Payment instruction,handler,2026-11-21 14:15,2026-11-21 14:21
+C-1120,travel,31200,Customer letter,handler,2026-11-21 14:29,2026-11-21 14:42
+C-1121,motor,49700,Claim received,system,2026-11-23 09:59,2026-11-23 09:59
+C-1121,motor,49700,Data entry,handler,2026-11-23 10:32,2026-11-23 10:43
+C-1121,motor,49700,Policy check,handler,2026-11-23 10:45,2026-11-23 10:58
+C-1121,motor,49700,Document check,handler,2026-11-23 11:00,2026-11-23 11:10
+C-1121,motor,49700,Assessment,handler,2026-11-23 11:35,2026-11-23 11:55
+C-1121,motor,49700,Supervisor approval,supervisor,2026-11-23 12:38,2026-11-23 12:42
+C-1121,motor,49700,Payment instruction,handler,2026-11-23 12:50,2026-11-23 12:55
+C-1121,motor,49700,Customer letter,handler,2026-11-23 12:56,2026-11-23 13:04
+C-1122,property,98500,Claim received,system,2026-11-24 10:48,2026-11-24 10:48
+C-1122,property,98500,Data entry,handler,2026-11-24 11:11,2026-11-24 11:26
+C-1122,property,98500,Policy check,handler,2026-11-24 11:29,2026-11-24 11:42
+C-1122,property,98500,Document check,handler,2026-11-24 11:45,2026-11-24 11:53
+C-1122,property,98500,Assessment,handler,2026-11-24 12:10,2026-11-24 12:29
+C-1122,property,98500,Sent back by supervisor,supervisor,2026-11-24 13:21,2026-11-24 13:24
+C-1122,property,98500,Assessment,handler,2026-11-24 13:54,2026-11-24 14:00
+C-1122,property,98500,Supervisor approval,supervisor,2026-11-24 14:41,2026-11-24 14:44
+C-1122,property,98500,Payment instruction,handler,2026-11-24 14:52,2026-11-24 14:57
+C-1122,property,98500,Customer letter,handler,2026-11-24 15:00,2026-11-24 15:09
+C-1123,motor,23700,Claim received,system,2026-11-25 11:59,2026-11-25 11:59
+C-1123,motor,23700,Data entry,handler,2026-11-25 12:20,2026-11-25 12:33
+C-1123,motor,23700,Policy check,handler,2026-11-25 12:38,2026-11-25 12:53
+C-1123,motor,23700,Document check,handler,2026-11-25 12:56,2026-11-25 13:06
+C-1123,motor,23700,Request missing documents,handler,2026-11-25 13:09,2026-11-25 13:14
+C-1123,motor,23700,Document check,handler,2026-11-29 12:54,2026-11-29 13:01
+C-1123,motor,23700,Assessment,handler,2026-11-29 13:35,2026-11-29 13:58
+C-1123,motor,23700,Supervisor approval,supervisor,2026-11-29 14:45,2026-11-29 14:49
+C-1123,motor,23700,Payment instruction,handler,2026-11-29 14:55,2026-11-29 15:01
+C-1123,motor,23700,Customer letter,handler,2026-11-29 15:12,2026-11-29 15:20
+C-1124,motor,86900,Claim received,system,2026-11-26 10:52,2026-11-26 10:52
+C-1124,motor,86900,Data entry,handler,2026-11-26 11:14,2026-11-26 11:30
+C-1124,motor,86900,Policy check,handler,2026-11-26 11:37,2026-11-26 11:49
+C-1124,motor,86900,Document check,handler,2026-11-26 11:52,2026-11-26 11:57
+C-1124,motor,86900,Assessment,handler,2026-11-26 12:18,2026-11-26 12:39
+C-1124,motor,86900,Supervisor approval,supervisor,2026-11-26 12:49,2026-11-26 12:51
+C-1124,motor,86900,Payment instruction,handler,2026-11-26 13:00,2026-11-26 13:05
+C-1124,motor,86900,Customer letter,handler,2026-11-26 13:06,2026-11-26 13:15
+C-1125,motor,159600,Claim received,system,2026-11-27 11:57,2026-11-27 11:57
+C-1125,motor,159600,Data entry,handler,2026-11-27 12:14,2026-11-27 12:38
+C-1125,motor,159600,Policy check,handler,2026-11-27 12:44,2026-11-27 12:59
+C-1125,motor,159600,Document check,handler,2026-11-27 13:01,2026-11-27 13:08
+C-1125,motor,159600,Request missing documents,handler,2026-11-27 13:10,2026-11-27 13:17
+C-1125,motor,159600,Document check,handler,2026-11-28 14:43,2026-11-28 14:49
+C-1125,motor,159600,Assessment,handler,2026-11-28 15:18,2026-11-28 15:39
+C-1125,motor,159600,Supervisor approval,supervisor,2026-11-28 16:22,2026-11-28 16:27
+C-1125,motor,159600,Payment instruction,handler,2026-11-28 16:33,2026-11-28 16:38
+C-1125,motor,159600,Customer letter,handler,2026-11-28 16:44,2026-11-28 16:54
+C-1126,health,33900,Claim received,system,2026-11-30 10:38,2026-11-30 10:38
+C-1126,health,33900,Data entry,handler,2026-11-30 10:43,2026-11-30 10:53
+C-1126,health,33900,Policy check,handler,2026-11-30 10:56,2026-11-30 11:12
+C-1126,health,33900,Document check,handler,2026-11-30 11:15,2026-11-30 11:21
+C-1126,health,33900,Assessment,handler,2026-11-30 11:33,2026-11-30 11:52
+C-1126,health,33900,Supervisor approval,supervisor,2026-11-30 12:25,2026-11-30 12:28
+C-1126,health,33900,Payment instruction,handler,2026-11-30 12:34,2026-11-30 12:41
+C-1126,health,33900,Customer letter,handler,2026-11-30 12:48,2026-11-30 12:57
+C-1127,health,68800,Claim received,system,2026-11-02 11:34,2026-11-02 11:34
+C-1127,health,68800,Data entry,handler,2026-11-02 11:51,2026-11-02 12:10
+C-1127,health,68800,Policy check,handler,2026-11-02 12:13,2026-11-02 12:23
+C-1127,health,68800,Document check,handler,2026-11-02 12:28,2026-11-02 12:37
+C-1127,health,68800,Assessment,handler,2026-11-02 13:10,2026-11-02 13:26
+C-1127,health,68800,Supervisor approval,supervisor,2026-11-02 14:09,2026-11-02 14:14
+C-1127,health,68800,Payment instruction,handler,2026-11-02 14:25,2026-11-02 14:29
+C-1127,health,68800,Customer letter,handler,2026-11-02 14:33,2026-11-02 14:44
+C-1128,health,21400,Claim received,system,2026-11-03 10:01,2026-11-03 10:01
+C-1128,health,21400,Data entry,handler,2026-11-03 10:19,2026-11-03 10:38
+C-1128,health,21400,Policy check,handler,2026-11-03 10:44,2026-11-03 11:00
+C-1128,health,21400,Document check,handler,2026-11-03 11:03,2026-11-03 11:14
+C-1128,health,21400,Request missing documents,handler,2026-11-03 11:16,2026-11-03 11:23
+C-1128,health,21400,Document check,handler,2026-11-04 10:56,2026-11-04 11:02
+C-1128,health,21400,Assessment,handler,2026-11-04 11:39,2026-11-04 12:05
+C-1128,health,21400,Supervisor approval,supervisor,2026-11-04 12:39,2026-11-04 12:42
+C-1128,health,21400,Payment instruction,handler,2026-11-04 12:53,2026-11-04 12:57
+C-1128,health,21400,Customer letter,handler,2026-11-04 13:02,2026-11-04 13:11
+C-1129,health,54000,Claim received,system,2026-11-04 10:08,2026-11-04 10:08
+C-1129,health,54000,Data entry,handler,2026-11-04 10:24,2026-11-04 10:36
+C-1129,health,54000,Policy check,handler,2026-11-04 10:43,2026-11-04 10:56
+C-1129,health,54000,Document check,handler,2026-11-04 10:58,2026-11-04 11:04
+C-1129,health,54000,Request missing documents,handler,2026-11-04 11:06,2026-11-04 11:12
+C-1129,health,54000,Document check,handler,2026-11-05 10:23,2026-11-05 10:30
+C-1129,health,54000,Assessment,handler,2026-11-05 10:50,2026-11-05 11:12
+C-1129,health,54000,Supervisor approval,supervisor,2026-11-05 12:05,2026-11-05 12:10
+C-1129,health,54000,Payment instruction,handler,2026-11-05 12:16,2026-11-05 12:21
+C-1129,health,54000,Customer letter,handler,2026-11-05 12:25,2026-11-05 12:32
+C-1130,property,57400,Claim received,system,2026-11-05 11:51,2026-11-05 11:51
+C-1130,property,57400,Data entry,handler,2026-11-05 12:17,2026-11-05 12:36
+C-1130,property,57400,Policy check,handler,2026-11-05 12:38,2026-11-05 12:53
+C-1130,property,57400,Document check,handler,2026-11-05 12:54,2026-11-05 13:01
+C-1130,property,57400,Assessment,handler,2026-11-05 13:34,2026-11-05 13:56
+C-1130,property,57400,Sent back by supervisor,supervisor,2026-11-05 14:45,2026-11-05 14:48
+C-1130,property,57400,Assessment,handler,2026-11-05 15:03,2026-11-05 15:09
+C-1130,property,57400,Supervisor approval,supervisor,2026-11-05 15:49,2026-11-05 15:54
+C-1130,property,57400,Payment instruction,handler,2026-11-05 16:03,2026-11-05 16:08
+C-1130,property,57400,Customer letter,handler,2026-11-05 16:16,2026-11-05 16:24
+C-1131,motor,72100,Claim received,system,2026-11-06 10:30,2026-11-06 10:30
+C-1131,motor,72100,Data entry,handler,2026-11-06 10:58,2026-11-06 11:17
+C-1131,motor,72100,Policy check,handler,2026-11-06 11:20,2026-11-06 11:33
+C-1131,motor,72100,Document check,handler,2026-11-06 11:37,2026-11-06 11:45
+C-1131,motor,72100,Assessment,handler,2026-11-06 12:19,2026-11-06 12:41
+C-1131,motor,72100,Supervisor approval,supervisor,2026-11-06 13:12,2026-11-06 13:16
+C-1131,motor,72100,Payment instruction,handler,2026-11-06 13:26,2026-11-06 13:29
+C-1131,motor,72100,Customer letter,handler,2026-11-06 13:35,2026-11-06 13:41
+C-1132,travel,47400,Claim received,system,2026-11-09 10:55,2026-11-09 10:55
+C-1132,travel,47400,Data entry,handler,2026-11-09 11:07,2026-11-09 11:21
+C-1132,travel,47400,Policy check,handler,2026-11-09 11:22,2026-11-09 11:31
+C-1132,travel,47400,Document check,handler,2026-11-09 11:35,2026-11-09 11:47
+C-1132,travel,47400,Assessment,handler,2026-11-09 12:13,2026-11-09 12:33
+C-1132,travel,47400,Supervisor approval,supervisor,2026-11-09 13:06,2026-11-09 13:11
+C-1132,travel,47400,Payment instruction,handler,2026-11-09 13:19,2026-11-09 13:24
+C-1132,travel,47400,Customer letter,handler,2026-11-09 13:32,2026-11-09 13:43
+C-1133,motor,48200,Claim received,system,2026-11-10 10:11,2026-11-10 10:11
+C-1133,motor,48200,Data entry,handler,2026-11-10 10:45,2026-11-10 11:05
+C-1133,motor,48200,Policy check,handler,2026-11-10 11:09,2026-11-10 11:22
+C-1133,motor,48200,Document check,handler,2026-11-10 11:25,2026-11-10 11:37
+C-1133,motor,48200,Assessment,handler,2026-11-10 11:57,2026-11-10 12:08
+C-1133,motor,48200,Supervisor approval,supervisor,2026-11-10 12:57,2026-11-10 12:59
+C-1133,motor,48200,Payment instruction,handler,2026-11-10 13:08,2026-11-10 13:12
+C-1133,motor,48200,Customer letter,handler,2026-11-10 13:16,2026-11-10 13:24
+C-1134,motor,113500,Claim received,system,2026-11-11 09:38,2026-11-11 09:38
+C-1134,motor,113500,Data entry,handler,2026-11-11 09:47,2026-11-11 10:10
+C-1134,motor,113500,Policy check,handler,2026-11-11 10:12,2026-11-11 10:25
+C-1134,motor,113500,Document check,handler,2026-11-11 10:28,2026-11-11 10:34
+C-1134,motor,113500,Assessment,handler,2026-11-11 11:09,2026-11-11 11:32
+C-1134,motor,113500,Supervisor approval,supervisor,2026-11-11 12:11,2026-11-11 12:15
+C-1134,motor,113500,Payment instruction,handler,2026-11-11 12:24,2026-11-11 12:30
+C-1134,motor,113500,Customer letter,handler,2026-11-11 12:34,2026-11-11 12:44
+C-1135,motor,156100,Claim received,system,2026-11-12 11:26,2026-11-12 11:26
+C-1135,motor,156100,Data entry,handler,2026-11-12 11:58,2026-11-12 12:10
+C-1135,motor,156100,Policy check,handler,2026-11-12 12:14,2026-11-12 12:30
+C-1135,motor,156100,Document check,handler,2026-11-12 12:34,2026-11-12 12:42
+C-1135,motor,156100,Assessment,handler,2026-11-12 13:10,2026-11-12 13:23
+C-1135,motor,156100,Supervisor approval,supervisor,2026-11-12 13:48,2026-11-12 13:53
+C-1135,motor,156100,Payment instruction,handler,2026-11-12 14:00,2026-11-12 14:05
+C-1135,motor,156100,Customer letter,handler,2026-11-12 14:10,2026-11-12 14:19
+C-1136,motor,57900,Claim received,system,2026-11-13 10:07,2026-11-13 10:07
+C-1136,motor,57900,Data entry,handler,2026-11-13 10:17,2026-11-13 10:37
+C-1136,motor,57900,Policy check,handler,2026-11-13 10:43,2026-11-13 10:59
+C-1136,motor,57900,Document check,handler,2026-11-13 11:02,2026-11-13 11:09
+C-1136,motor,57900,Assessment,handler,2026-11-13 11:32,2026-11-13 11:48
+C-1136,motor,57900,Supervisor approval,supervisor,2026-11-13 12:07,2026-11-13 12:11
+C-1136,motor,57900,Payment instruction,handler,2026-11-13 12:24,2026-11-13 12:29
+C-1136,motor,57900,Customer letter,handler,2026-11-13 12:37,2026-11-13 12:45
+C-1137,motor,76200,Claim received,system,2026-11-16 10:09,2026-11-16 10:09
+C-1137,motor,76200,Data entry,handler,2026-11-16 10:27,2026-11-16 10:42
+C-1137,motor,76200,Policy check,handler,2026-11-16 10:43,2026-11-16 10:54
+C-1137,motor,76200,Document check,handler,2026-11-16 10:58,2026-11-16 11:07
+C-1137,motor,76200,Assessment,handler,2026-11-16 11:24,2026-11-16 11:49
+C-1137,motor,76200,Supervisor approval,supervisor,2026-11-16 12:24,2026-11-16 12:30
+C-1137,motor,76200,Payment instruction,handler,2026-11-16 12:35,2026-11-16 12:41
+C-1137,motor,76200,Customer letter,handler,2026-11-16 12:54,2026-11-16 13:00
+C-1138,health,163400,Claim received,system,2026-11-17 10:27,2026-11-17 10:27
+C-1138,health,163400,Data entry,handler,2026-11-17 11:00,2026-11-17 11:21
+C-1138,health,163400,Policy check,handler,2026-11-17 11:23,2026-11-17 11:41
+C-1138,health,163400,Document check,handler,2026-11-17 11:44,2026-11-17 11:51
+C-1138,health,163400,Assessment,handler,2026-11-17 12:21,2026-11-17 12:38
+C-1138,health,163400,Supervisor approval,supervisor,2026-11-17 13:21,2026-11-17 13:25
+C-1138,health,163400,Payment instruction,handler,2026-11-17 13:34,2026-11-17 13:38
+C-1138,health,163400,Customer letter,handler,2026-11-17 13:44,2026-11-17 13:53
+C-1139,motor,15700,Claim received,system,2026-11-18 10:12,2026-11-18 10:12
+C-1139,motor,15700,Data entry,handler,2026-11-18 10:29,2026-11-18 10:42
+C-1139,motor,15700,Policy check,handler,2026-11-18 10:43,2026-11-18 10:55
+C-1139,motor,15700,Document check,handler,2026-11-18 10:58,2026-11-18 11:05
+C-1139,motor,15700,Request missing documents,handler,2026-11-18 11:06,2026-11-18 11:15
+C-1139,motor,15700,Document check,handler,2026-11-21 09:17,2026-11-21 09:24
+C-1139,motor,15700,Assessment,handler,2026-11-21 09:39,2026-11-21 09:52
+C-1139,motor,15700,Supervisor approval,supervisor,2026-11-21 10:51,2026-11-21 10:54
+C-1139,motor,15700,Payment instruction,handler,2026-11-21 11:02,2026-11-21 11:07
+C-1139,motor,15700,Customer letter,handler,2026-11-21 11:14,2026-11-21 11:21
+C-1140,health,362000,Claim received,system,2026-11-19 10:36,2026-11-19 10:36
+C-1140,health,362000,Data entry,handler,2026-11-19 11:07,2026-11-19 11:22
+C-1140,health,362000,Policy check,handler,2026-11-19 11:30,2026-11-19 11:39
+C-1140,health,362000,Document check,handler,2026-11-19 11:41,2026-11-19 11:51
+C-1140,health,362000,Assessment,handler,2026-11-19 12:19,2026-11-19 12:37
+C-1140,health,362000,Supervisor approval,supervisor,2026-11-19 13:04,2026-11-19 13:08
+C-1140,health,362000,Payment instruction,handler,2026-11-19 13:13,2026-11-19 13:17
+C-1140,health,362000,Customer letter,handler,2026-11-19 13:24,2026-11-19 13:33
+C-1141,health,122300,Claim received,system,2026-11-20 11:13,2026-11-20 11:13
+C-1141,health,122300,Data entry,handler,2026-11-20 11:53,2026-11-20 12:04
+C-1141,health,122300,Policy check,handler,2026-11-20 12:07,2026-11-20 12:25
+C-1141,health,122300,Document check,handler,2026-11-20 12:27,2026-11-20 12:37
+C-1141,health,122300,Assessment,handler,2026-11-20 13:06,2026-11-20 13:18
+C-1141,health,122300,Supervisor approval,supervisor,2026-11-20 14:08,2026-11-20 14:13
+C-1141,health,122300,Payment instruction,handler,2026-11-20 14:21,2026-11-20 14:26
+C-1141,health,122300,Customer letter,handler,2026-11-20 14:34,2026-11-20 14:45
+C-1142,motor,47400,Claim received,system,2026-11-23 10:39,2026-11-23 10:39
+C-1142,motor,47400,Data entry,handler,2026-11-23 11:10,2026-11-23 11:28
+C-1142,motor,47400,Policy check,handler,2026-11-23 11:34,2026-11-23 11:43
+C-1142,motor,47400,Document check,handler,2026-11-23 11:47,2026-11-23 11:51
+C-1142,motor,47400,Assessment,handler,2026-11-23 12:12,2026-11-23 12:31
+C-1142,motor,47400,Supervisor approval,supervisor,2026-11-23 13:11,2026-11-23 13:14
+C-1142,motor,47400,Payment instruction,handler,2026-11-23 13:27,2026-11-23 13:33
+C-1142,motor,47400,Customer letter,handler,2026-11-23 13:37,2026-11-23 13:46
+C-1143,health,36800,Claim received,system,2026-11-24 11:36,2026-11-24 11:36
+C-1143,health,36800,Data entry,handler,2026-11-24 12:06,2026-11-24 12:24
+C-1143,health,36800,Policy check,handler,2026-11-24 12:28,2026-11-24 12:47
+C-1143,health,36800,Document check,handler,2026-11-24 12:49,2026-11-24 12:56
+C-1143,health,36800,Assessment,handler,2026-11-24 13:31,2026-11-24 13:59
+C-1143,health,36800,Supervisor approval,supervisor,2026-11-24 14:29,2026-11-24 14:32
+C-1143,health,36800,Payment instruction,handler,2026-11-24 14:40,2026-11-24 14:46
+C-1143,health,36800,Customer letter,handler,2026-11-24 14:48,2026-11-24 14:53
+C-1144,property,97400,Claim received,system,2026-11-25 11:45,2026-11-25 11:45
+C-1144,property,97400,Data entry,handler,2026-11-25 12:03,2026-11-25 12:20
+C-1144,property,97400,Policy check,handler,2026-11-25 12:23,2026-11-25 12:35
+C-1144,property,97400,Document check,handler,2026-11-25 12:39,2026-11-25 12:49
+C-1144,property,97400,Assessment,handler,2026-11-25 13:19,2026-11-25 13:34
+C-1144,property,97400,Supervisor approval,supervisor,2026-11-25 14:25,2026-11-25 14:29
+C-1144,property,97400,Payment instruction,handler,2026-11-25 14:36,2026-11-25 14:40
+C-1144,property,97400,Customer letter,handler,2026-11-25 14:48,2026-11-25 14:57
+C-1145,travel,42300,Claim received,system,2026-11-26 10:06,2026-11-26 10:06
+C-1145,travel,42300,Data entry,handler,2026-11-26 10:26,2026-11-26 10:44
+C-1145,travel,42300,Policy check,handler,2026-11-26 10:48,2026-11-26 11:03
+C-1145,travel,42300,Document check,handler,2026-11-26 11:07,2026-11-26 11:12
+C-1145,travel,42300,Assessment,handler,2026-11-26 11:42,2026-11-26 11:56
+C-1145,travel,42300,Supervisor approval,supervisor,2026-11-26 12:48,2026-11-26 12:51
+C-1145,travel,42300,Payment instruction,handler,2026-11-26 13:02,2026-11-26 13:06
+C-1145,travel,42300,Customer letter,handler,2026-11-26 13:10,2026-11-26 13:17
+C-1146,motor,15300,Claim received,system,2026-11-27 10:23,2026-11-27 10:23
+C-1146,motor,15300,Data entry,handler,2026-11-27 10:43,2026-11-27 11:01
+C-1146,motor,15300,Policy check,handler,2026-11-27 11:05,2026-11-27 11:21
+C-1146,motor,15300,Document check,handler,2026-11-27 11:25,2026-11-27 11:32
+C-1146,motor,15300,Assessment,handler,2026-11-27 11:54,2026-11-27 12:09
+C-1146,motor,15300,Supervisor approval,supervisor,2026-11-27 12:41,2026-11-27 12:44
+C-1146,motor,15300,Payment instruction,handler,2026-11-27 12:51,2026-11-27 12:56
+C-1146,motor,15300,Customer letter,handler,2026-11-27 13:04,2026-11-27 13:13
+C-1147,property,63300,Claim received,system,2026-11-30 09:53,2026-11-30 09:53
+C-1147,property,63300,Data entry,handler,2026-11-30 10:21,2026-11-30 10:39
+C-1147,property,63300,Policy check,handler,2026-11-30 10:40,2026-11-30 10:47
+C-1147,property,63300,Document check,handler,2026-11-30 10:50,2026-11-30 11:00
+C-1147,property,63300,Assessment,handler,2026-11-30 11:28,2026-11-30 11:49
+C-1147,property,63300,Supervisor approval,supervisor,2026-11-30 12:47,2026-11-30 12:52
+C-1147,property,63300,Payment instruction,handler,2026-11-30 12:57,2026-11-30 13:02
+C-1147,property,63300,Customer letter,handler,2026-11-30 13:09,2026-11-30 13:17
+C-1148,health,49100,Claim received,system,2026-11-02 10:57,2026-11-02 10:57
+C-1148,health,49100,Data entry,handler,2026-11-02 11:20,2026-11-02 11:33
+C-1148,health,49100,Policy check,handler,2026-11-02 11:34,2026-11-02 11:48
+C-1148,health,49100,Document check,handler,2026-11-02 11:52,2026-11-02 12:00
+C-1148,health,49100,Assessment,handler,2026-11-02 12:39,2026-11-02 12:54
+C-1148,health,49100,Supervisor approval,supervisor,2026-11-02 13:44,2026-11-02 13:49
+C-1148,health,49100,Payment instruction,handler,2026-11-02 13:59,2026-11-02 14:04
+C-1148,health,49100,Customer letter,handler,2026-11-02 14:12,2026-11-02 14:24
+C-1149,motor,36800,Claim received,system,2026-11-03 10:37,2026-11-03 10:37
+C-1149,motor,36800,Data entry,handler,2026-11-03 10:55,2026-11-03 11:14
+C-1149,motor,36800,Policy check,handler,2026-11-03 11:22,2026-11-03 11:40
+C-1149,motor,36800,Document check,handler,2026-11-03 11:46,2026-11-03 11:54
+C-1149,motor,36800,Assessment,handler,2026-11-03 12:16,2026-11-03 12:32
+C-1149,motor,36800,Supervisor approval,supervisor,2026-11-03 13:08,2026-11-03 13:12
+C-1149,motor,36800,Payment instruction,handler,2026-11-03 13:20,2026-11-03 13:24
+C-1149,motor,36800,Customer letter,handler,2026-11-03 13:31,2026-11-03 13:38
+C-1150,property,307100,Claim received,system,2026-11-04 10:22,2026-11-04 10:22
+C-1150,property,307100,Data entry,handler,2026-11-04 10:33,2026-11-04 10:44
+C-1150,property,307100,Policy check,handler,2026-11-04 10:45,2026-11-04 10:58
+C-1150,property,307100,Document check,handler,2026-11-04 11:01,2026-11-04 11:11
+C-1150,property,307100,Assessment,handler,2026-11-04 11:33,2026-11-04 11:51
+C-1150,property,307100,Supervisor approval,supervisor,2026-11-04 12:44,2026-11-04 12:48
+C-1150,property,307100,Payment instruction,handler,2026-11-04 12:58,2026-11-04 13:04
+C-1150,property,307100,Customer letter,handler,2026-11-04 13:09,2026-11-04 13:18
+C-1151,property,74800,Claim received,system,2026-11-05 10:11,2026-11-05 10:11
+C-1151,property,74800,Data entry,handler,2026-11-05 10:31,2026-11-05 10:48
+C-1151,property,74800,Policy check,handler,2026-11-05 10:53,2026-11-05 11:11
+C-1151,property,74800,Document check,handler,2026-11-05 11:14,2026-11-05 11:20
+C-1151,property,74800,Assessment,handler,2026-11-05 11:42,2026-11-05 12:01
+C-1151,property,74800,Supervisor approval,supervisor,2026-11-05 12:32,2026-11-05 12:36
+C-1151,property,74800,Payment instruction,handler,2026-11-05 12:42,2026-11-05 12:47
+C-1151,property,74800,Customer letter,handler,2026-11-05 12:52,2026-11-05 13:01
+C-1152,motor,99400,Claim received,system,2026-11-06 10:49,2026-11-06 10:49
+C-1152,motor,99400,Data entry,handler,2026-11-06 11:14,2026-11-06 11:31
+C-1152,motor,99400,Policy check,handler,2026-11-06 11:36,2026-11-06 11:53
+C-1152,motor,99400,Document check,handler,2026-11-06 11:55,2026-11-06 12:04
+C-1152,motor,99400,Assessment,handler,2026-11-06 12:41,2026-11-06 13:01
+C-1152,motor,99400,Supervisor approval,supervisor,2026-11-06 13:32,2026-11-06 13:36
+C-1152,motor,99400,Payment instruction,handler,2026-11-06 13:40,2026-11-06 13:45
+C-1152,motor,99400,Customer letter,handler,2026-11-06 14:02,2026-11-06 14:13
+C-1153,motor,49700,Claim received,system,2026-11-09 10:41,2026-11-09 10:41
+C-1153,motor,49700,Data entry,handler,2026-11-09 11:07,2026-11-09 11:27
+C-1153,motor,49700,Policy check,handler,2026-11-09 11:31,2026-11-09 11:43
+C-1153,motor,49700,Document check,handler,2026-11-09 11:46,2026-11-09 11:58
+C-1153,motor,49700,Assessment,handler,2026-11-09 12:23,2026-11-09 12:30
+C-1153,motor,49700,Supervisor approval,supervisor,2026-11-09 13:08,2026-11-09 13:12
+C-1153,motor,49700,Payment instruction,handler,2026-11-09 13:18,2026-11-09 13:24
+C-1153,motor,49700,Customer letter,handler,2026-11-09 13:28,2026-11-09 13:38
+C-1154,motor,25500,Claim received,system,2026-11-10 11:00,2026-11-10 11:00
+C-1154,motor,25500,Data entry,handler,2026-11-10 11:19,2026-11-10 11:43
+C-1154,motor,25500,Policy check,handler,2026-11-10 11:47,2026-11-10 11:56
+C-1154,motor,25500,Document check,handler,2026-11-10 11:59,2026-11-10 12:04
+C-1154,motor,25500,Request missing documents,handler,2026-11-10 12:07,2026-11-10 12:14
+C-1154,motor,25500,Document check,handler,2026-11-12 12:34,2026-11-12 12:44
+C-1154,motor,25500,Assessment,handler,2026-11-12 12:53,2026-11-12 13:17
+C-1154,motor,25500,Supervisor approval,supervisor,2026-11-12 14:08,2026-11-12 14:13
+C-1154,motor,25500,Payment instruction,handler,2026-11-12 14:21,2026-11-12 14:27
+C-1154,motor,25500,Customer letter,handler,2026-11-12 14:31,2026-11-12 14:39
+C-1155,motor,14400,Claim received,system,2026-11-11 10:09,2026-11-11 10:09
+C-1155,motor,14400,Data entry,handler,2026-11-11 10:29,2026-11-11 10:45
+C-1155,motor,14400,Policy check,handler,2026-11-11 10:51,2026-11-11 11:07
+C-1155,motor,14400,Document check,handler,2026-11-11 11:10,2026-11-11 11:17
+C-1155,motor,14400,Request missing documents,handler,2026-11-11 11:19,2026-11-11 11:28
+C-1155,motor,14400,Document check,handler,2026-11-12 13:32,2026-11-12 13:40
+C-1155,motor,14400,Assessment,handler,2026-11-12 14:33,2026-11-12 14:49
+C-1155,motor,14400,Supervisor approval,supervisor,2026-11-12 15:35,2026-11-12 15:40
+C-1155,motor,14400,Payment instruction,handler,2026-11-12 15:47,2026-11-12 15:51
+C-1155,motor,14400,Customer letter,handler,2026-11-12 15:59,2026-11-12 16:11
+C-1156,travel,42600,Claim received,system,2026-11-12 11:10,2026-11-12 11:10
+C-1156,travel,42600,Data entry,handler,2026-11-12 11:30,2026-11-12 11:38
+C-1156,travel,42600,Policy check,handler,2026-11-12 11:43,2026-11-12 11:51
+C-1156,travel,42600,Document check,handler,2026-11-12 11:53,2026-11-12 12:01
+C-1156,travel,42600,Assessment,handler,2026-11-12 12:44,2026-11-12 13:07
+C-1156,travel,42600,Supervisor approval,supervisor,2026-11-12 14:02,2026-11-12 14:07
+C-1156,travel,42600,Payment instruction,handler,2026-11-12 14:12,2026-11-12 14:15
+C-1156,travel,42600,Customer letter,handler,2026-11-12 14:20,2026-11-12 14:29
+C-1157,health,97800,Claim received,system,2026-11-13 11:32,2026-11-13 11:32
+C-1157,health,97800,Data entry,handler,2026-11-13 11:43,2026-11-13 12:03
+C-1157,health,97800,Policy check,handler,2026-11-13 12:06,2026-11-13 12:17
+C-1157,health,97800,Document check,handler,2026-11-13 12:20,2026-11-13 12:26
+C-1157,health,97800,Assessment,handler,2026-11-13 12:46,2026-11-13 13:04
+C-1157,health,97800,Supervisor approval,supervisor,2026-11-13 13:54,2026-11-13 13:59
+C-1157,health,97800,Payment instruction,handler,2026-11-13 14:04,2026-11-13 14:10
+C-1157,health,97800,Customer letter,handler,2026-11-13 14:19,2026-11-13 14:29
+C-1158,health,53400,Claim received,system,2026-11-16 10:41,2026-11-16 10:41
+C-1158,health,53400,Data entry,handler,2026-11-16 11:04,2026-11-16 11:18
+C-1158,health,53400,Policy check,handler,2026-11-16 11:25,2026-11-16 11:39
+C-1158,health,53400,Document check,handler,2026-11-16 11:42,2026-11-16 11:47
+C-1158,health,53400,Assessment,handler,2026-11-16 12:10,2026-11-16 12:39
+C-1158,health,53400,Supervisor approval,supervisor,2026-11-16 13:21,2026-11-16 13:25
+C-1158,health,53400,Payment instruction,handler,2026-11-16 13:33,2026-11-16 13:40
+C-1158,health,53400,Customer letter,handler,2026-11-16 13:51,2026-11-16 13:58
+C-1159,property,34400,Claim received,system,2026-11-17 10:25,2026-11-17 10:25
+C-1159,property,34400,Data entry,handler,2026-11-17 10:32,2026-11-17 10:54
+C-1159,property,34400,Policy check,handler,2026-11-17 10:55,2026-11-17 11:09
+C-1159,property,34400,Document check,handler,2026-11-17 11:12,2026-11-17 11:17
+C-1159,property,34400,Assessment,handler,2026-11-17 11:43,2026-11-17 11:52
+C-1159,property,34400,Supervisor approval,supervisor,2026-11-17 12:36,2026-11-17 12:38
+C-1159,property,34400,Payment instruction,handler,2026-11-17 12:44,2026-11-17 12:49
+C-1159,property,34400,Customer letter,handler,2026-11-17 12:53,2026-11-17 13:05
+C-1160,travel,15900,Claim received,system,2026-11-18 11:15,2026-11-18 11:15
+C-1160,travel,15900,Data entry,handler,2026-11-18 11:39,2026-11-18 11:48
+C-1160,travel,15900,Policy check,handler,2026-11-18 11:53,2026-11-18 12:09
+C-1160,travel,15900,Document check,handler,2026-11-18 12:12,2026-11-18 12:22
+C-1160,travel,15900,Assessment,handler,2026-11-18 12:52,2026-11-18 13:09
+C-1160,travel,15900,Supervisor approval,supervisor,2026-11-18 14:20,2026-11-18 14:25
+C-1160,travel,15900,Payment instruction,handler,2026-11-18 14:30,2026-11-18 14:35
+C-1160,travel,15900,Customer letter,handler,2026-11-18 14:45,2026-11-18 14:56
+C-1161,property,84500,Claim received,system,2026-11-19 10:06,2026-11-19 10:06
+C-1161,property,84500,Data entry,handler,2026-11-19 10:28,2026-11-19 10:44
+C-1161,property,84500,Policy check,handler,2026-11-19 10:51,2026-11-19 11:02
+C-1161,property,84500,Document check,handler,2026-11-19 11:05,2026-11-19 11:09
+C-1161,property,84500,Assessment,handler,2026-11-19 11:41,2026-11-19 11:47
+C-1161,property,84500,Supervisor approval,supervisor,2026-11-19 12:02,2026-11-19 12:06
+C-1161,property,84500,Payment instruction,handler,2026-11-19 12:12,2026-11-19 12:17
+C-1161,property,84500,Customer letter,handler,2026-11-19 12:23,2026-11-19 12:37
+C-1162,health,69300,Claim received,system,2026-11-20 10:50,2026-11-20 10:50
+C-1162,health,69300,Data entry,handler,2026-11-20 11:09,2026-11-20 11:27
+C-1162,health,69300,Policy check,handler,2026-11-20 11:29,2026-11-20 11:45
+C-1162,health,69300,Document check,handler,2026-11-20 11:47,2026-11-20 11:57
+C-1162,health,69300,Request missing documents,handler,2026-11-20 11:59,2026-11-20 12:01
+C-1162,health,69300,Document check,handler,2026-11-22 13:25,2026-11-22 13:32
+C-1162,health,69300,Assessment,handler,2026-11-22 13:52,2026-11-22 14:17
+C-1162,health,69300,Supervisor approval,supervisor,2026-11-22 15:07,2026-11-22 15:10
+C-1162,health,69300,Payment instruction,handler,2026-11-22 15:18,2026-11-22 15:24
+C-1162,health,69300,Customer letter,handler,2026-11-22 15:35,2026-11-22 15:45
+C-1163,health,68900,Claim received,system,2026-11-23 09:31,2026-11-23 09:31
+C-1163,health,68900,Data entry,handler,2026-11-23 09:59,2026-11-23 10:14
+C-1163,health,68900,Policy check,handler,2026-11-23 10:16,2026-11-23 10:23
+C-1163,health,68900,Document check,handler,2026-11-23 10:26,2026-11-23 10:34
+C-1163,health,68900,Request missing documents,handler,2026-11-23 10:36,2026-11-23 10:38
+C-1163,health,68900,Document check,handler,2026-11-25 09:23,2026-11-25 09:32
+C-1163,health,68900,Assessment,handler,2026-11-25 10:03,2026-11-25 10:19
+C-1163,health,68900,Supervisor approval,supervisor,2026-11-25 10:56,2026-11-25 11:01
+C-1163,health,68900,Payment instruction,handler,2026-11-25 11:10,2026-11-25 11:15
+C-1163,health,68900,Customer letter,handler,2026-11-25 11:22,2026-11-25 11:26
+C-1164,motor,41900,Claim received,system,2026-11-24 10:04,2026-11-24 10:04
+C-1164,motor,41900,Data entry,handler,2026-11-24 10:26,2026-11-24 10:41
+C-1164,motor,41900,Policy check,handler,2026-11-24 10:44,2026-11-24 10:57
+C-1164,motor,41900,Document check,handler,2026-11-24 11:01,2026-11-24 11:11
+C-1164,motor,41900,Request missing documents,handler,2026-11-24 11:13,2026-11-24 11:18
+C-1164,motor,41900,Document check,handler,2026-11-27 11:45,2026-11-27 11:55
+C-1164,motor,41900,Assessment,handler,2026-11-27 12:13,2026-11-27 12:26
+C-1164,motor,41900,Supervisor approval,supervisor,2026-11-27 13:09,2026-11-27 13:14
+C-1164,motor,41900,Payment instruction,handler,2026-11-27 13:24,2026-11-27 13:30
+C-1164,motor,41900,Customer letter,handler,2026-11-27 13:34,2026-11-27 13:42
+C-1165,health,223500,Claim received,system,2026-11-25 11:32,2026-11-25 11:32
+C-1165,health,223500,Data entry,handler,2026-11-25 11:53,2026-11-25 12:12
+C-1165,health,223500,Policy check,handler,2026-11-25 12:17,2026-11-25 12:34
+C-1165,health,223500,Document check,handler,2026-11-25 12:38,2026-11-25 12:42
+C-1165,health,223500,Request missing documents,handler,2026-11-25 12:45,2026-11-25 12:53
+C-1165,health,223500,Document check,handler,2026-11-26 13:27,2026-11-26 13:33
+C-1165,health,223500,Assessment,handler,2026-11-26 13:49,2026-11-26 14:03
+C-1165,health,223500,Supervisor approval,supervisor,2026-11-26 14:59,2026-11-26 15:03
+C-1165,health,223500,Payment instruction,handler,2026-11-26 15:13,2026-11-26 15:18
+C-1165,health,223500,Customer letter,handler,2026-11-26 15:24,2026-11-26 15:33
+C-1166,travel,26000,Claim received,system,2026-11-26 11:03,2026-11-26 11:03
+C-1166,travel,26000,Data entry,handler,2026-11-26 11:15,2026-11-26 11:29
+C-1166,travel,26000,Policy check,handler,2026-11-26 11:32,2026-11-26 11:45
+C-1166,travel,26000,Document check,handler,2026-11-26 11:48,2026-11-26 11:55
+C-1166,travel,26000,Request missing documents,handler,2026-11-26 11:59,2026-11-26 12:03
+C-1166,travel,26000,Document check,handler,2026-11-27 11:46,2026-11-27 11:51
+C-1166,travel,26000,Assessment,handler,2026-11-27 12:10,2026-11-27 12:33
+C-1166,travel,26000,Supervisor approval,supervisor,2026-11-27 13:06,2026-11-27 13:08
+C-1166,travel,26000,Payment instruction,handler,2026-11-27 13:14,2026-11-27 13:17
+C-1166,travel,26000,Customer letter,handler,2026-11-27 13:20,2026-11-27 13:26
+C-1167,motor,94600,Claim received,system,2026-11-27 11:27,2026-11-27 11:27
+C-1167,motor,94600,Data entry,handler,2026-11-27 11:50,2026-11-27 12:08
+C-1167,motor,94600,Policy check,handler,2026-11-27 12:15,2026-11-27 12:30
+C-1167,motor,94600,Document check,handler,2026-11-27 12:32,2026-11-27 12:42
+C-1167,motor,94600,Assessment,handler,2026-11-27 13:04,2026-11-27 13:28
+C-1167,motor,94600,Sent back by supervisor,supervisor,2026-11-27 14:03,2026-11-27 14:08
+C-1167,motor,94600,Assessment,handler,2026-11-27 14:16,2026-11-27 14:25
+C-1167,motor,94600,Supervisor approval,supervisor,2026-11-27 15:07,2026-11-27 15:11
+C-1167,motor,94600,Payment instruction,handler,2026-11-27 15:25,2026-11-27 15:31
+C-1167,motor,94600,Customer letter,handler,2026-11-27 15:38,2026-11-27 15:51
+C-1168,motor,55900,Claim received,system,2026-11-30 11:09,2026-11-30 11:09
+C-1168,motor,55900,Data entry,handler,2026-11-30 11:30,2026-11-30 11:43
+C-1168,motor,55900,Policy check,handler,2026-11-30 11:44,2026-11-30 11:56
+C-1168,motor,55900,Document check,handler,2026-11-30 12:00,2026-11-30 12:06
+C-1168,motor,55900,Assessment,handler,2026-11-30 12:33,2026-11-30 12:48
+C-1168,motor,55900,Supervisor approval,supervisor,2026-11-30 13:44,2026-11-30 13:47
+C-1168,motor,55900,Payment instruction,handler,2026-11-30 13:49,2026-11-30 13:54
+C-1168,motor,55900,Customer letter,handler,2026-11-30 13:58,2026-11-30 14:07
+C-1169,motor,42500,Claim received,system,2026-11-02 10:22,2026-11-02 10:22
+C-1169,motor,42500,Data entry,handler,2026-11-02 10:53,2026-11-02 11:16
+C-1169,motor,42500,Policy check,handler,2026-11-02 11:17,2026-11-02 11:31
+C-1169,motor,42500,Document check,handler,2026-11-02 11:34,2026-11-02 11:40
+C-1169,motor,42500,Request missing documents,handler,2026-11-02 11:41,2026-11-02 11:48
+C-1169,motor,42500,Document check,handler,2026-11-05 12:17,2026-11-05 12:23
+C-1169,motor,42500,Assessment,handler,2026-11-05 13:02,2026-11-05 13:25
+C-1169,motor,42500,Supervisor approval,supervisor,2026-11-05 13:42,2026-11-05 13:47
+C-1169,motor,42500,Payment instruction,handler,2026-11-05 13:54,2026-11-05 13:58
+C-1169,motor,42500,Customer letter,handler,2026-11-05 14:03,2026-11-05 14:14
+C-1170,health,291900,Claim received,system,2026-11-03 10:37,2026-11-03 10:37
+C-1170,health,291900,Data entry,handler,2026-11-03 10:58,2026-11-03 11:14
+C-1170,health,291900,Policy check,handler,2026-11-03 11:17,2026-11-03 11:36
+C-1170,health,291900,Document check,handler,2026-11-03 11:40,2026-11-03 11:46
+C-1170,health,291900,Assessment,handler,2026-11-03 12:10,2026-11-03 12:30
+C-1170,health,291900,Supervisor approval,supervisor,2026-11-03 13:32,2026-11-03 13:36
+C-1170,health,291900,Payment instruction,handler,2026-11-03 13:45,2026-11-03 13:51
+C-1170,health,291900,Customer letter,handler,2026-11-03 13:56,2026-11-03 14:07
+C-1171,motor,56900,Claim received,system,2026-11-04 09:49,2026-11-04 09:49
+C-1171,motor,56900,Data entry,handler,2026-11-04 10:04,2026-11-04 10:26
+C-1171,motor,56900,Policy check,handler,2026-11-04 10:27,2026-11-04 10:46
+C-1171,motor,56900,Document check,handler,2026-11-04 10:48,2026-11-04 10:53
+C-1171,motor,56900,Request missing documents,handler,2026-11-04 10:56,2026-11-04 11:03
+C-1171,motor,56900,Document check,handler,2026-11-07 11:32,2026-11-07 11:40
+C-1171,motor,56900,Assessment,handler,2026-11-07 11:57,2026-11-07 12:09
+C-1171,motor,56900,Supervisor approval,supervisor,2026-11-07 12:32,2026-11-07 12:37
+C-1171,motor,56900,Payment instruction,handler,2026-11-07 12:43,2026-11-07 12:48
+C-1171,motor,56900,Customer letter,handler,2026-11-07 12:49,2026-11-07 12:59
+C-1172,health,261200,Claim received,system,2026-11-05 10:46,2026-11-05 10:46
+C-1172,health,261200,Data entry,handler,2026-11-05 10:52,2026-11-05 11:05
+C-1172,health,261200,Policy check,handler,2026-11-05 11:06,2026-11-05 11:18
+C-1172,health,261200,Document check,handler,2026-11-05 11:22,2026-11-05 11:31
+C-1172,health,261200,Assessment,handler,2026-11-05 11:49,2026-11-05 12:03
+C-1172,health,261200,Supervisor approval,supervisor,2026-11-05 12:56,2026-11-05 13:01
+C-1172,health,261200,Payment instruction,handler,2026-11-05 13:03,2026-11-05 13:08
+C-1172,health,261200,Customer letter,handler,2026-11-05 13:15,2026-11-05 13:21
+C-1173,travel,41300,Claim received,system,2026-11-06 10:55,2026-11-06 10:55
+C-1173,travel,41300,Data entry,handler,2026-11-06 11:11,2026-11-06 11:33
+C-1173,travel,41300,Policy check,handler,2026-11-06 11:37,2026-11-06 11:55
+C-1173,travel,41300,Document check,handler,2026-11-06 11:57,2026-11-06 12:07
+C-1173,travel,41300,Assessment,handler,2026-11-06 12:29,2026-11-06 12:55
+C-1173,travel,41300,Supervisor approval,supervisor,2026-11-06 13:18,2026-11-06 13:23
+C-1173,travel,41300,Payment instruction,handler,2026-11-06 13:30,2026-11-06 13:34
+C-1173,travel,41300,Customer letter,handler,2026-11-06 13:35,2026-11-06 13:45
+C-1174,motor,27200,Claim received,system,2026-11-09 10:39,2026-11-09 10:39
+C-1174,motor,27200,Data entry,handler,2026-11-09 10:54,2026-11-09 11:10
+C-1174,motor,27200,Policy check,handler,2026-11-09 11:12,2026-11-09 11:27
+C-1174,motor,27200,Document check,handler,2026-11-09 11:30,2026-11-09 11:36
+C-1174,motor,27200,Assessment,handler,2026-11-09 12:13,2026-11-09 12:39
+C-1174,motor,27200,Supervisor approval,supervisor,2026-11-09 12:57,2026-11-09 13:02
+C-1174,motor,27200,Payment instruction,handler,2026-11-09 13:08,2026-11-09 13:11
+C-1174,motor,27200,Customer letter,handler,2026-11-09 13:15,2026-11-09 13:26
+C-1175,health,56200,Claim received,system,2026-11-10 10:18,2026-11-10 10:18
+C-1175,health,56200,Data entry,handler,2026-11-10 10:47,2026-11-10 10:56
+C-1175,health,56200,Policy check,handler,2026-11-10 10:59,2026-11-10 11:15
+C-1175,health,56200,Document check,handler,2026-11-10 11:18,2026-11-10 11:27
+C-1175,health,56200,Assessment,handler,2026-11-10 11:42,2026-11-10 12:08
+C-1175,health,56200,Supervisor approval,supervisor,2026-11-10 13:01,2026-11-10 13:05
+C-1175,health,56200,Payment instruction,handler,2026-11-10 13:10,2026-11-10 13:14
+C-1175,health,56200,Customer letter,handler,2026-11-10 13:18,2026-11-10 13:25
+C-1176,health,148100,Claim received,system,2026-11-11 11:04,2026-11-11 11:04
+C-1176,health,148100,Data entry,handler,2026-11-11 11:21,2026-11-11 11:43
+C-1176,health,148100,Policy check,handler,2026-11-11 11:49,2026-11-11 12:07
+C-1176,health,148100,Document check,handler,2026-11-11 12:09,2026-11-11 12:18
+C-1176,health,148100,Request missing documents,handler,2026-11-11 12:19,2026-11-11 12:26
+C-1176,health,148100,Document check,handler,2026-11-15 12:40,2026-11-15 12:45
+C-1176,health,148100,Assessment,handler,2026-11-15 13:17,2026-11-15 13:38
+C-1176,health,148100,Supervisor approval,supervisor,2026-11-15 14:31,2026-11-15 14:35
+C-1176,health,148100,Payment instruction,handler,2026-11-15 14:45,2026-11-15 14:52
+C-1176,health,148100,Customer letter,handler,2026-11-15 15:00,2026-11-15 15:13
+C-1177,motor,45400,Claim received,system,2026-11-12 11:08,2026-11-12 11:08
+C-1177,motor,45400,Data entry,handler,2026-11-12 11:23,2026-11-12 11:44
+C-1177,motor,45400,Policy check,handler,2026-11-12 11:49,2026-11-12 12:03
+C-1177,motor,45400,Document check,handler,2026-11-12 12:05,2026-11-12 12:15
+C-1177,motor,45400,Assessment,handler,2026-11-12 12:39,2026-11-12 12:51
+C-1177,motor,45400,Supervisor approval,supervisor,2026-11-12 13:35,2026-11-12 13:39
+C-1177,motor,45400,Payment instruction,handler,2026-11-12 13:52,2026-11-12 13:57
+C-1177,motor,45400,Customer letter,handler,2026-11-12 13:59,2026-11-12 14:09
+C-1178,motor,59800,Claim received,system,2026-11-13 10:24,2026-11-13 10:24
+C-1178,motor,59800,Data entry,handler,2026-11-13 10:59,2026-11-13 11:17
+C-1178,motor,59800,Policy check,handler,2026-11-13 11:23,2026-11-13 11:39
+C-1178,motor,59800,Document check,handler,2026-11-13 11:41,2026-11-13 11:51
+C-1178,motor,59800,Assessment,handler,2026-11-13 12:41,2026-11-13 13:03
+C-1178,motor,59800,Supervisor approval,supervisor,2026-11-13 13:18,2026-11-13 13:23
+C-1178,motor,59800,Payment instruction,handler,2026-11-13 13:32,2026-11-13 13:36
+C-1178,motor,59800,Customer letter,handler,2026-11-13 13:44,2026-11-13 13:54
+C-1179,health,30400,Claim received,system,2026-11-16 10:04,2026-11-16 10:04
+C-1179,health,30400,Data entry,handler,2026-11-16 10:20,2026-11-16 10:40
+C-1179,health,30400,Policy check,handler,2026-11-16 10:41,2026-11-16 10:54
+C-1179,health,30400,Document check,handler,2026-11-16 10:56,2026-11-16 11:05
+C-1179,health,30400,Assessment,handler,2026-11-16 11:43,2026-11-16 12:02
+C-1179,health,30400,Supervisor approval,supervisor,2026-11-16 12:56,2026-11-16 13:00
+C-1179,health,30400,Payment instruction,handler,2026-11-16 13:06,2026-11-16 13:11
+C-1179,health,30400,Customer letter,handler,2026-11-16 13:15,2026-11-16 13:24
+C-1180,health,43700,Claim received,system,2026-11-17 09:34,2026-11-17 09:34
+C-1180,health,43700,Data entry,handler,2026-11-17 10:00,2026-11-17 10:17
+C-1180,health,43700,Policy check,handler,2026-11-17 10:20,2026-11-17 10:41
+C-1180,health,43700,Document check,handler,2026-11-17 10:43,2026-11-17 10:51
+C-1180,health,43700,Assessment,handler,2026-11-17 11:22,2026-11-17 11:38
+C-1180,health,43700,Supervisor approval,supervisor,2026-11-17 12:02,2026-11-17 12:06
+C-1180,health,43700,Payment instruction,handler,2026-11-17 12:11,2026-11-17 12:16
+C-1180,health,43700,Customer letter,handler,2026-11-17 12:18,2026-11-17 12:29
+C-1181,motor,65300,Claim received,system,2026-11-18 11:56,2026-11-18 11:56
+C-1181,motor,65300,Data entry,handler,2026-11-18 12:08,2026-11-18 12:25
+C-1181,motor,65300,Policy check,handler,2026-11-18 12:28,2026-11-18 12:38
+C-1181,motor,65300,Document check,handler,2026-11-18 12:40,2026-11-18 12:49
+C-1181,motor,65300,Request missing documents,handler,2026-11-18 12:50,2026-11-18 12:58
+C-1181,motor,65300,Document check,handler,2026-11-21 14:04,2026-11-21 14:10
+C-1181,motor,65300,Assessment,handler,2026-11-21 14:32,2026-11-21 14:53
+C-1181,motor,65300,Supervisor approval,supervisor,2026-11-21 15:31,2026-11-21 15:35
+C-1181,motor,65300,Payment instruction,handler,2026-11-21 15:43,2026-11-21 15:46
+C-1181,motor,65300,Customer letter,handler,2026-11-21 15:50,2026-11-21 16:00
+C-1182,motor,29600,Claim received,system,2026-11-19 10:03,2026-11-19 10:03
+C-1182,motor,29600,Data entry,handler,2026-11-19 10:32,2026-11-19 10:49
+C-1182,motor,29600,Policy check,handler,2026-11-19 10:51,2026-11-19 11:05
+C-1182,motor,29600,Document check,handler,2026-11-19 11:08,2026-11-19 11:16
+C-1182,motor,29600,Assessment,handler,2026-11-19 11:42,2026-11-19 11:53
+C-1182,motor,29600,Supervisor approval,supervisor,2026-11-19 12:27,2026-11-19 12:31
+C-1182,motor,29600,Payment instruction,handler,2026-11-19 12:41,2026-11-19 12:48
+C-1182,motor,29600,Customer letter,handler,2026-11-19 12:56,2026-11-19 13:05
+C-1183,travel,40200,Claim received,system,2026-11-20 10:50,2026-11-20 10:50
+C-1183,travel,40200,Data entry,handler,2026-11-20 11:11,2026-11-20 11:30
+C-1183,travel,40200,Policy check,handler,2026-11-20 11:35,2026-11-20 11:52
+C-1183,travel,40200,Document check,handler,2026-11-20 11:56,2026-11-20 12:05
+C-1183,travel,40200,Assessment,handler,2026-11-20 12:37,2026-11-20 12:59
+C-1183,travel,40200,Supervisor approval,supervisor,2026-11-20 13:40,2026-11-20 13:46
+C-1183,travel,40200,Payment instruction,handler,2026-11-20 13:52,2026-11-20 13:58
+C-1183,travel,40200,Customer letter,handler,2026-11-20 14:06,2026-11-20 14:15
+C-1184,health,93100,Claim received,system,2026-11-23 10:03,2026-11-23 10:03
+C-1184,health,93100,Data entry,handler,2026-11-23 10:24,2026-11-23 10:40
+C-1184,health,93100,Policy check,handler,2026-11-23 10:43,2026-11-23 10:56
+C-1184,health,93100,Document check,handler,2026-11-23 11:00,2026-11-23 11:08
+C-1184,health,93100,Assessment,handler,2026-11-23 11:34,2026-11-23 11:52
+C-1184,health,93100,Sent back by supervisor,supervisor,2026-11-23 12:37,2026-11-23 12:40
+C-1184,health,93100,Assessment,handler,2026-11-23 12:51,2026-11-23 13:01
+C-1184,health,93100,Supervisor approval,supervisor,2026-11-23 13:29,2026-11-23 13:33
+C-1184,health,93100,Payment instruction,handler,2026-11-23 13:42,2026-11-23 13:47
+C-1184,health,93100,Customer letter,handler,2026-11-23 13:48,2026-11-23 14:01
+C-1185,motor,29300,Claim received,system,2026-11-24 10:31,2026-11-24 10:31
+C-1185,motor,29300,Data entry,handler,2026-11-24 10:59,2026-11-24 11:18
+C-1185,motor,29300,Policy check,handler,2026-11-24 11:19,2026-11-24 11:37
+C-1185,motor,29300,Document check,handler,2026-11-24 11:40,2026-11-24 11:49
+C-1185,motor,29300,Assessment,handler,2026-11-24 12:14,2026-11-24 12:33
+C-1185,motor,29300,Supervisor approval,supervisor,2026-11-24 13:31,2026-11-24 13:36
+C-1185,motor,29300,Payment instruction,handler,2026-11-24 13:40,2026-11-24 13:46
+C-1185,motor,29300,Customer letter,handler,2026-11-24 13:51,2026-11-24 13:58
+C-1186,health,25600,Claim received,system,2026-11-25 10:53,2026-11-25 10:53
+C-1186,health,25600,Data entry,handler,2026-11-25 10:58,2026-11-25 11:15
+C-1186,health,25600,Policy check,handler,2026-11-25 11:21,2026-11-25 11:32
+C-1186,health,25600,Document check,handler,2026-11-25 11:35,2026-11-25 11:44
+C-1186,health,25600,Assessment,handler,2026-11-25 12:06,2026-11-25 12:22
+C-1186,health,25600,Supervisor approval,supervisor,2026-11-25 13:05,2026-11-25 13:08
+C-1186,health,25600,Payment instruction,handler,2026-11-25 13:16,2026-11-25 13:22
+C-1186,health,25600,Customer letter,handler,2026-11-25 13:28,2026-11-25 13:39
+C-1187,health,386000,Claim received,system,2026-11-26 10:03,2026-11-26 10:03
+C-1187,health,386000,Data entry,handler,2026-11-26 10:33,2026-11-26 10:54
+C-1187,health,386000,Policy check,handler,2026-11-26 11:00,2026-11-26 11:12
+C-1187,health,386000,Document check,handler,2026-11-26 11:14,2026-11-26 11:22
+C-1187,health,386000,Request missing documents,handler,2026-11-26 11:23,2026-11-26 11:29
+C-1187,health,386000,Document check,handler,2026-11-30 11:55,2026-11-30 12:03
+C-1187,health,386000,Assessment,handler,2026-11-30 12:28,2026-11-30 12:56
+C-1187,health,386000,Supervisor approval,supervisor,2026-11-30 13:19,2026-11-30 13:23
+C-1187,health,386000,Payment instruction,handler,2026-11-30 13:34,2026-11-30 13:39
+C-1187,health,386000,Customer letter,handler,2026-11-30 13:40,2026-11-30 13:50
+C-1188,motor,52900,Claim received,system,2026-11-27 10:46,2026-11-27 10:46
+C-1188,motor,52900,Data entry,handler,2026-11-27 11:08,2026-11-27 11:23
+C-1188,motor,52900,Policy check,handler,2026-11-27 11:28,2026-11-27 11:42
+C-1188,motor,52900,Document check,handler,2026-11-27 11:45,2026-11-27 11:52
+C-1188,motor,52900,Assessment,handler,2026-11-27 12:24,2026-11-27 12:41
+C-1188,motor,52900,Supervisor approval,supervisor,2026-11-27 13:16,2026-11-27 13:19
+C-1188,motor,52900,Payment instruction,handler,2026-11-27 13:25,2026-11-27 13:30
+C-1188,motor,52900,Customer letter,handler,2026-11-27 13:39,2026-11-27 13:45
+C-1189,motor,56600,Claim received,system,2026-11-30 10:12,2026-11-30 10:12
+C-1189,motor,56600,Data entry,handler,2026-11-30 10:37,2026-11-30 10:48
+C-1189,motor,56600,Policy check,handler,2026-11-30 10:52,2026-11-30 11:05
+C-1189,motor,56600,Document check,handler,2026-11-30 11:08,2026-11-30 11:15
+C-1189,motor,56600,Assessment,handler,2026-11-30 11:27,2026-11-30 11:41
+C-1189,motor,56600,Supervisor approval,supervisor,2026-11-30 12:29,2026-11-30 12:34
+C-1189,motor,56600,Payment instruction,handler,2026-11-30 12:38,2026-11-30 12:42
+C-1189,motor,56600,Customer letter,handler,2026-11-30 12:51,2026-11-30 12:59
+C-1190,health,36300,Claim received,system,2026-11-02 11:10,2026-11-02 11:10
+C-1190,health,36300,Data entry,handler,2026-11-02 11:27,2026-11-02 11:52
+C-1190,health,36300,Policy check,handler,2026-11-02 11:54,2026-11-02 12:04
+C-1190,health,36300,Document check,handler,2026-11-02 12:06,2026-11-02 12:14
+C-1190,health,36300,Request missing documents,handler,2026-11-02 12:16,2026-11-02 12:23
+C-1190,health,36300,Document check,handler,2026-11-05 11:23,2026-11-05 11:30
+C-1190,health,36300,Assessment,handler,2026-11-05 11:49,2026-11-05 12:07
+C-1190,health,36300,Supervisor approval,supervisor,2026-11-05 12:40,2026-11-05 12:45
+C-1190,health,36300,Payment instruction,handler,2026-11-05 12:58,2026-11-05 13:04
+C-1190,health,36300,Customer letter,handler,2026-11-05 13:11,2026-11-05 13:19
+C-1191,property,52300,Claim received,system,2026-11-03 10:32,2026-11-03 10:32
+C-1191,property,52300,Data entry,handler,2026-11-03 10:33,2026-11-03 10:51
+C-1191,property,52300,Policy check,handler,2026-11-03 10:56,2026-11-03 11:10
+C-1191,property,52300,Document check,handler,2026-11-03 11:13,2026-11-03 11:20
+C-1191,property,52300,Request missing documents,handler,2026-11-03 11:21,2026-11-03 11:27
+C-1191,property,52300,Document check,handler,2026-11-07 10:20,2026-11-07 10:28
+C-1191,property,52300,Assessment,handler,2026-11-07 10:43,2026-11-07 11:02
+C-1191,property,52300,Supervisor approval,supervisor,2026-11-07 11:57,2026-11-07 12:01
+C-1191,property,52300,Payment instruction,handler,2026-11-07 12:10,2026-11-07 12:15
+C-1191,property,52300,Customer letter,handler,2026-11-07 12:23,2026-11-07 12:31
+C-1192,property,275600,Claim received,system,2026-11-04 10:03,2026-11-04 10:03
+C-1192,property,275600,Data entry,handler,2026-11-04 10:17,2026-11-04 10:39
+C-1192,property,275600,Policy check,handler,2026-11-04 10:46,2026-11-04 11:05
+C-1192,property,275600,Document check,handler,2026-11-04 11:08,2026-11-04 11:15
+C-1192,property,275600,Assessment,handler,2026-11-04 11:20,2026-11-04 11:40
+C-1192,property,275600,Supervisor approval,supervisor,2026-11-04 12:28,2026-11-04 12:34
+C-1192,property,275600,Payment instruction,handler,2026-11-04 12:41,2026-11-04 12:48
+C-1192,property,275600,Customer letter,handler,2026-11-04 12:56,2026-11-04 13:03
+C-1193,health,82600,Claim received,system,2026-11-05 10:57,2026-11-05 10:57
+C-1193,health,82600,Data entry,handler,2026-11-05 11:28,2026-11-05 11:46
+C-1193,health,82600,Policy check,handler,2026-11-05 11:50,2026-11-05 12:05
+C-1193,health,82600,Document check,handler,2026-11-05 12:06,2026-11-05 12:17
+C-1193,health,82600,Assessment,handler,2026-11-05 12:44,2026-11-05 13:03
+C-1193,health,82600,Supervisor approval,supervisor,2026-11-05 14:15,2026-11-05 14:18
+C-1193,health,82600,Payment instruction,handler,2026-11-05 14:22,2026-11-05 14:26
+C-1193,health,82600,Customer letter,handler,2026-11-05 14:27,2026-11-05 14:36
+C-1194,motor,45200,Claim received,system,2026-11-06 10:08,2026-11-06 10:08
+C-1194,motor,45200,Data entry,handler,2026-11-06 10:22,2026-11-06 10:41
+C-1194,motor,45200,Policy check,handler,2026-11-06 10:49,2026-11-06 11:05
+C-1194,motor,45200,Document check,handler,2026-11-06 11:09,2026-11-06 11:17
+C-1194,motor,45200,Assessment,handler,2026-11-06 11:57,2026-11-06 12:12
+C-1194,motor,45200,Supervisor approval,supervisor,2026-11-06 13:08,2026-11-06 13:12
+C-1194,motor,45200,Payment instruction,handler,2026-11-06 13:18,2026-11-06 13:25
+C-1194,motor,45200,Customer letter,handler,2026-11-06 13:30,2026-11-06 13:42
+C-1195,motor,33100,Claim received,system,2026-11-09 10:33,2026-11-09 10:33
+C-1195,motor,33100,Data entry,handler,2026-11-09 10:58,2026-11-09 11:20
+C-1195,motor,33100,Policy check,handler,2026-11-09 11:22,2026-11-09 11:33
+C-1195,motor,33100,Document check,handler,2026-11-09 11:37,2026-11-09 11:45
+C-1195,motor,33100,Assessment,handler,2026-11-09 12:13,2026-11-09 12:36
+C-1195,motor,33100,Supervisor approval,supervisor,2026-11-09 13:10,2026-11-09 13:13
+C-1195,motor,33100,Payment instruction,handler,2026-11-09 13:18,2026-11-09 13:24
+C-1195,motor,33100,Customer letter,handler,2026-11-09 13:28,2026-11-09 13:35
+C-1196,property,80000,Claim received,system,2026-11-10 10:09,2026-11-10 10:09
+C-1196,property,80000,Data entry,handler,2026-11-10 10:31,2026-11-10 10:48
+C-1196,property,80000,Policy check,handler,2026-11-10 10:55,2026-11-10 11:05
+C-1196,property,80000,Document check,handler,2026-11-10 11:07,2026-11-10 11:17
+C-1196,property,80000,Assessment,handler,2026-11-10 11:37,2026-11-10 11:52
+C-1196,property,80000,Supervisor approval,supervisor,2026-11-10 12:48,2026-11-10 12:53
+C-1196,property,80000,Payment instruction,handler,2026-11-10 13:04,2026-11-10 13:08
+C-1196,property,80000,Customer letter,handler,2026-11-10 13:12,2026-11-10 13:23
+C-1197,travel,43700,Claim received,system,2026-11-11 11:21,2026-11-11 11:21
+C-1197,travel,43700,Data entry,handler,2026-11-11 11:36,2026-11-11 11:53
+C-1197,travel,43700,Policy check,handler,2026-11-11 11:58,2026-11-11 12:06
+C-1197,travel,43700,Document check,handler,2026-11-11 12:09,2026-11-11 12:15
+C-1197,travel,43700,Assessment,handler,2026-11-11 12:20,2026-11-11 12:37
+C-1197,travel,43700,Supervisor approval,supervisor,2026-11-11 13:26,2026-11-11 13:30
+C-1197,travel,43700,Payment instruction,handler,2026-11-11 13:38,2026-11-11 13:44
+C-1197,travel,43700,Customer letter,handler,2026-11-11 13:49,2026-11-11 14:01
+C-1198,motor,39600,Claim received,system,2026-11-12 10:01,2026-11-12 10:01
+C-1198,motor,39600,Data entry,handler,2026-11-12 10:11,2026-11-12 10:20
+C-1198,motor,39600,Policy check,handler,2026-11-12 10:23,2026-11-12 10:35
+C-1198,motor,39600,Document check,handler,2026-11-12 10:39,2026-11-12 10:43
+C-1198,motor,39600,Assessment,handler,2026-11-12 11:14,2026-11-12 11:34
+C-1198,motor,39600,Supervisor approval,supervisor,2026-11-12 12:20,2026-11-12 12:25
+C-1198,motor,39600,Payment instruction,handler,2026-11-12 12:30,2026-11-12 12:35
+C-1198,motor,39600,Customer letter,handler,2026-11-12 12:36,2026-11-12 12:45
+C-1199,property,83100,Claim received,system,2026-11-13 11:29,2026-11-13 11:29
+C-1199,property,83100,Data entry,handler,2026-11-13 11:54,2026-11-13 12:14
+C-1199,property,83100,Policy check,handler,2026-11-13 12:17,2026-11-13 12:29
+C-1199,property,83100,Document check,handler,2026-11-13 12:31,2026-11-13 12:37
+C-1199,property,83100,Assessment,handler,2026-11-13 12:50,2026-11-13 13:14
+C-1199,property,83100,Supervisor approval,supervisor,2026-11-13 13:45,2026-11-13 13:50
+C-1199,property,83100,Payment instruction,handler,2026-11-13 13:56,2026-11-13 14:00
+C-1199,property,83100,Customer letter,handler,2026-11-13 14:06,2026-11-13 14:13
+C-1200,travel,40600,Claim received,system,2026-11-16 11:59,2026-11-16 11:59
+C-1200,travel,40600,Data entry,handler,2026-11-16 12:25,2026-11-16 12:48
+C-1200,travel,40600,Policy check,handler,2026-11-16 12:50,2026-11-16 13:00
+C-1200,travel,40600,Document check,handler,2026-11-16 13:03,2026-11-16 13:08
+C-1200,travel,40600,Assessment,handler,2026-11-16 13:38,2026-11-16 13:49
+C-1200,travel,40600,Supervisor approval,supervisor,2026-11-16 14:57,2026-11-16 15:01
+C-1200,travel,40600,Payment instruction,handler,2026-11-16 15:11,2026-11-16 15:17
+C-1200,travel,40600,Customer letter,handler,2026-11-16 15:26,2026-11-16 15:35

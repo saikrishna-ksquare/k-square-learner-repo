@@ -1,0 +1,17 @@
+CLAIM DOCUMENTS: C-1204 (made-up data for training)
+
+--- Email from customer ---
+From: Meena Pillai
+Subject: Claim for appendix surgery, policy MM-POL-23310
+
+Dear Sir/Madam,
+I had an emergency appendix operation at Sahyadri Hospital on 5 November 2026. Please reimburse Rs 1,45,000.
+Attached: claim form, discharge summary, final bill, prescription.
+Meena Pillai
+
+--- Attachment: Final bill (extract) ---
+Sahyadri Hospital, Deccan. Bill no. SH-55120. Patient: Meena Pillai.
+Surgery package (laparoscopic appendectomy): 98,000
+Room (2 days): 16,000 | Medicines: 7,450 | Investigations: 8,900
+Less: advance paid by patient: 0
+NET PAYABLE: Rs 1,30,350

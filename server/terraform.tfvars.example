@@ -1,0 +1,2 @@
+# Your own values. Copy this file to terraform.tfvars, then change the address.
+my_ip = "YOUR_IP"

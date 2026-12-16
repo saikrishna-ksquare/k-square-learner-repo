@@ -1,0 +1,19 @@
+CLAIM DOCUMENTS: C-1201 (made-up data for training)
+
+--- Email from customer ---
+From: Priya Nair
+Subject: Claim for car damage, policy MM-POL-10234
+
+Dear Meridian team,
+On 9 November 2026 at about 6 pm, another car reversed into my parked Hyundai i20 in the Phoenix Mall parking, Pune. The rear bumper is cracked and the left tail light is broken. The other driver accepted it and gave me his details (Rohan Kulkarni, MH12 KX 4410). We did not file a police report because nobody was hurt and he agreed it was his fault.
+I am claiming Rs 38,500 as per the garage estimate.
+Attached: claim form, my driving licence, RC of my car, garage estimate, 4 photos.
+Regards, Priya Nair, 98xxxxxx21
+
+--- Attachment: Garage estimate ---
+Sai Auto Works, Baner, Pune. Estimate no. 2231, date 10/11/2026
+Vehicle: Hyundai i20, MH12 PN 7781
+Rear bumper (replace): 14,200
+Tail lamp assembly LH: 9,800
+Paint and labour: 14,500
+TOTAL: Rs 38,500

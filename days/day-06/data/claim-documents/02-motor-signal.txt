@@ -1,0 +1,16 @@
+CLAIM DOCUMENTS: C-1202 (made-up data for training)
+
+--- Email from customer ---
+From: Arvind Shetty
+Subject: Accident claim MM-POL-11872
+
+Hello,
+My car hit a two-wheeler at the Karve Road signal on 12 November 2026. The rider fell and hurt his arm, and his scooter was damaged. My front grille and headlight are broken. I took the rider to the hospital and paid Rs 4,000 for his first aid myself.
+Please process my claim for the repair, Rs 52,300, and the Rs 4,000.
+Attached: claim form, licence, RC, garage estimate, photos.
+Thanks, Arvind
+
+--- Attachment: Garage estimate ---
+Shree Motors, Kothrud. Estimate 118, 13/11/2026
+Front grille: 11,500 | Headlamp RH: 18,900 | Bonnet denting and paint: 21,900
+TOTAL: 52,300
